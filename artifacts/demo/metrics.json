@@ -184,58 +184,58 @@
     }
   },
   "corpus_fingerprint": {
-    "size": 2587,
+    "size": 2612,
     "source": "demo",
-    "updated_through": "2026-10"
+    "updated_through": "2026-11"
   },
-  "created_at": "2026-11-03T12:43:26+00:00",
+  "created_at": "2026-12-04T05:50:34+00:00",
   "cross_model_similarity": {
-    "lda-lsa": 0.3477,
-    "lda-nmf": 0.6011,
-    "lsa-nmf": 0.3534
+    "lda-lsa": 0.3449,
+    "lda-nmf": 0.5878,
+    "lsa-nmf": 0.3579
   },
-  "documents": 2587,
-  "holdout_size": 388,
+  "documents": 2612,
+  "holdout_size": 392,
   "metrics": {
     "lda": {
-      "ari": 0.25677358105102716,
+      "ari": 0.44591306943083836,
       "converged": 0.0,
       "diversity": 0.85,
-      "fit_seconds": 24.0,
-      "holdout_perplexity": 5090.13342309005,
-      "most_similar_pair": 0.17647058823529413,
+      "fit_seconds": 16.5,
+      "holdout_perplexity": 5148.454981666928,
+      "most_similar_pair": 0.25,
       "n_iter": 50.0,
-      "nmi": 0.3715085037516677,
-      "npmi": 0.1638978915784764,
-      "pairwise_overlap": 0.0334905892181434,
-      "purity": 0.6093678944974988,
-      "umass": -1.7207329345529438
+      "nmi": 0.46783089498759156,
+      "npmi": 0.09907345009345703,
+      "pairwise_overlap": 0.031902673350041766,
+      "purity": 0.7225225225225225,
+      "umass": -1.9399015635264338
     },
     "lsa": {
-      "ari": 0.0057124665294179386,
-      "diversity": 0.6875,
-      "explained_variance_ratio": 0.037725224054884446,
-      "fit_seconds": 0.1,
+      "ari": 0.004368018604416929,
+      "diversity": 0.6375,
+      "explained_variance_ratio": 0.037158495024716895,
+      "fit_seconds": 0.2,
       "most_similar_pair": 0.25,
-      "nmi": 0.1063550794138437,
-      "npmi": 0.12650726234930743,
-      "pairwise_overlap": 0.0789012973610497,
-      "purity": 0.2705775352432924,
-      "umass": -1.9342874292913201
+      "nmi": 0.09626415724465545,
+      "npmi": 0.096652880643974,
+      "pairwise_overlap": 0.08688387635756058,
+      "purity": 0.2653153153153153,
+      "umass": -2.067384124917573
     },
     "nmf": {
-      "ari": 0.46518278276068925,
-      "diversity": 0.8875,
-      "fit_seconds": 2.1,
+      "ari": 0.4858888100305831,
+      "diversity": 0.9125,
+      "fit_seconds": 2.2,
       "most_similar_pair": 0.1111111111111111,
-      "n_iter": 80.0,
-      "nmi": 0.47854469501366587,
-      "npmi": 0.19229806147315343,
-      "pairwise_overlap": 0.017126148705096073,
-      "purity": 0.7758071850841292,
-      "reconstruction_error": 333.42829605323567,
-      "umass": -1.8097889895292014
+      "n_iter": 110.0,
+      "nmi": 0.4953815987025681,
+      "npmi": 0.2022485359778825,
+      "pairwise_overlap": 0.013366750208855471,
+      "purity": 0.781981981981982,
+      "reconstruction_error": 335.43438035098626,
+      "umass": -1.764118695622045
     }
   },
-  "train_size": 2199
+  "train_size": 2220
 }

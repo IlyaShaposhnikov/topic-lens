@@ -1,865 +1,865 @@
 model,period,topic,share,label
-lda,2018-01-01,1,0.12857650974417456,1. learn · train · feature
-lda,2018-04-01,1,0.11960053966168194,1. learn · train · feature
-lda,2018-07-01,1,0.10822014169571069,1. learn · train · feature
-lda,2018-10-01,1,0.1320269734839878,1. learn · train · feature
-lda,2019-01-01,1,0.1094314771389072,1. learn · train · feature
-lda,2019-04-01,1,0.15356635652285716,1. learn · train · feature
-lda,2019-07-01,1,0.09060042586618187,1. learn · train · feature
-lda,2019-10-01,1,0.09945722360771789,1. learn · train · feature
-lda,2020-01-01,1,0.11237767354977317,1. learn · train · feature
-lda,2020-04-01,1,0.08352781318110507,1. learn · train · feature
-lda,2020-07-01,1,0.07948174114281976,1. learn · train · feature
-lda,2020-10-01,1,0.09560540500664681,1. learn · train · feature
-lda,2021-01-01,1,0.12522329693702644,1. learn · train · feature
-lda,2021-04-01,1,0.08286869606209853,1. learn · train · feature
-lda,2021-07-01,1,0.10250616758287535,1. learn · train · feature
-lda,2021-10-01,1,0.11836103849557646,1. learn · train · feature
-lda,2022-01-01,1,0.12143266341617077,1. learn · train · feature
-lda,2022-04-01,1,0.1434972500022463,1. learn · train · feature
-lda,2022-07-01,1,0.11387077699894538,1. learn · train · feature
-lda,2022-10-01,1,0.14428509269182066,1. learn · train · feature
-lda,2023-01-01,1,0.10687882667172209,1. learn · train · feature
-lda,2023-04-01,1,0.1437380580842146,1. learn · train · feature
-lda,2023-07-01,1,0.0912446552718491,1. learn · train · feature
-lda,2023-10-01,1,0.11521793648106564,1. learn · train · feature
-lda,2024-01-01,1,0.07719783558006352,1. learn · train · feature
-lda,2024-04-01,1,0.1107596759564346,1. learn · train · feature
-lda,2024-07-01,1,0.11259773460654507,1. learn · train · feature
-lda,2024-10-01,1,0.09003024128767288,1. learn · train · feature
-lda,2025-01-01,1,0.09883754299586464,1. learn · train · feature
-lda,2025-04-01,1,0.09705595688367781,1. learn · train · feature
-lda,2025-07-01,1,0.09515294231668836,1. learn · train · feature
-lda,2025-10-01,1,0.10859157671308771,1. learn · train · feature
-lda,2026-01-01,1,0.11360318499044621,1. learn · train · feature
-lda,2026-04-01,1,0.07436006745938398,1. learn · train · feature
-lda,2026-07-01,1,0.0787320533824672,1. learn · train · feature
-lda,2026-10-01,1,0.08163791070521123,1. learn · train · feature
-lda,2018-01-01,2,0.04128731214265075,2. attack · detection · detect
-lda,2018-04-01,2,0.040466043548232536,2. attack · detection · detect
-lda,2018-07-01,2,0.050733531521935146,2. attack · detection · detect
-lda,2018-10-01,2,0.04330072343378782,2. attack · detection · detect
-lda,2019-01-01,2,0.03730795994895971,2. attack · detection · detect
-lda,2019-04-01,2,0.06341155584904384,2. attack · detection · detect
-lda,2019-07-01,2,0.06980667644947262,2. attack · detection · detect
-lda,2019-10-01,2,0.039693102332107724,2. attack · detection · detect
-lda,2020-01-01,2,0.05403113681442082,2. attack · detection · detect
-lda,2020-04-01,2,0.031221852658712447,2. attack · detection · detect
-lda,2020-07-01,2,0.043727120257794745,2. attack · detection · detect
-lda,2020-10-01,2,0.05176835134260034,2. attack · detection · detect
-lda,2021-01-01,2,0.055626693495175725,2. attack · detection · detect
-lda,2021-04-01,2,0.031062476807109034,2. attack · detection · detect
-lda,2021-07-01,2,0.04470701593506312,2. attack · detection · detect
-lda,2021-10-01,2,0.04571749479494818,2. attack · detection · detect
-lda,2022-01-01,2,0.04680703252958084,2. attack · detection · detect
-lda,2022-04-01,2,0.026533932009096057,2. attack · detection · detect
-lda,2022-07-01,2,0.04151774037322078,2. attack · detection · detect
-lda,2022-10-01,2,0.04877667382116696,2. attack · detection · detect
-lda,2023-01-01,2,0.042295408823464546,2. attack · detection · detect
-lda,2023-04-01,2,0.030436573242820956,2. attack · detection · detect
-lda,2023-07-01,2,0.030243402297264008,2. attack · detection · detect
-lda,2023-10-01,2,0.051206545675759205,2. attack · detection · detect
-lda,2024-01-01,2,0.03568766990115086,2. attack · detection · detect
-lda,2024-04-01,2,0.023197129487501016,2. attack · detection · detect
-lda,2024-07-01,2,0.05246404653285138,2. attack · detection · detect
-lda,2024-10-01,2,0.03123753107594579,2. attack · detection · detect
-lda,2025-01-01,2,0.05875277154383051,2. attack · detection · detect
-lda,2025-04-01,2,0.043621748400538306,2. attack · detection · detect
-lda,2025-07-01,2,0.0233835887995725,2. attack · detection · detect
-lda,2025-10-01,2,0.0323080521947052,2. attack · detection · detect
-lda,2026-01-01,2,0.041330319662104834,2. attack · detection · detect
-lda,2026-04-01,2,0.049998436143645644,2. attack · detection · detect
-lda,2026-07-01,2,0.043949284372293264,2. attack · detection · detect
-lda,2026-10-01,2,0.05831434677272943,2. attack · detection · detect
-lda,2018-01-01,3,0.12265068705832595,3. robot · control · environment
-lda,2018-04-01,3,0.14011024970210356,3. robot · control · environment
-lda,2018-07-01,3,0.10354894739183526,3. robot · control · environment
-lda,2018-10-01,3,0.12553127109551623,3. robot · control · environment
-lda,2019-01-01,3,0.12560992519879616,3. robot · control · environment
-lda,2019-04-01,3,0.12214013537836685,3. robot · control · environment
-lda,2019-07-01,3,0.12919253823995017,3. robot · control · environment
-lda,2019-10-01,3,0.10989157320181632,3. robot · control · environment
-lda,2020-01-01,3,0.11676771822314835,3. robot · control · environment
-lda,2020-04-01,3,0.120727511960219,3. robot · control · environment
-lda,2020-07-01,3,0.14020561304897958,3. robot · control · environment
-lda,2020-10-01,3,0.14904482190431134,3. robot · control · environment
-lda,2021-01-01,3,0.1272026333968382,3. robot · control · environment
-lda,2021-04-01,3,0.1444662249878185,3. robot · control · environment
-lda,2021-07-01,3,0.15141667601375766,3. robot · control · environment
-lda,2021-10-01,3,0.12733782340775812,3. robot · control · environment
-lda,2022-01-01,3,0.10822951352734841,3. robot · control · environment
-lda,2022-04-01,3,0.1150155075738801,3. robot · control · environment
-lda,2022-07-01,3,0.16482700646592205,3. robot · control · environment
-lda,2022-10-01,3,0.11285966391016382,3. robot · control · environment
-lda,2023-01-01,3,0.10176673623057715,3. robot · control · environment
-lda,2023-04-01,3,0.14065132508971612,3. robot · control · environment
-lda,2023-07-01,3,0.14695287040606508,3. robot · control · environment
-lda,2023-10-01,3,0.07433085960911899,3. robot · control · environment
-lda,2024-01-01,3,0.14375778738289094,3. robot · control · environment
-lda,2024-04-01,3,0.12911184555897182,3. robot · control · environment
-lda,2024-07-01,3,0.07507209044385002,3. robot · control · environment
-lda,2024-10-01,3,0.11792210772739442,3. robot · control · environment
-lda,2025-01-01,3,0.08878171590102972,3. robot · control · environment
-lda,2025-04-01,3,0.09948332670486638,3. robot · control · environment
-lda,2025-07-01,3,0.1075263609688969,3. robot · control · environment
-lda,2025-10-01,3,0.1505262771836958,3. robot · control · environment
-lda,2026-01-01,3,0.1395028038762013,3. robot · control · environment
-lda,2026-04-01,3,0.10556195462866091,3. robot · control · environment
-lda,2026-07-01,3,0.1299435432140892,3. robot · control · environment
-lda,2026-10-01,3,0.10126852874627858,3. robot · control · environment
-lda,2018-01-01,4,0.07010992866708203,4. object · network · video
-lda,2018-04-01,4,0.0951521843154751,4. object · network · video
-lda,2018-07-01,4,0.03922313117041162,4. object · network · video
-lda,2018-10-01,4,0.06660513534096034,4. object · network · video
-lda,2019-01-01,4,0.06701297318623205,4. object · network · video
-lda,2019-04-01,4,0.049659081505945855,4. object · network · video
-lda,2019-07-01,4,0.04578935266024291,4. object · network · video
-lda,2019-10-01,4,0.05113950619427116,4. object · network · video
-lda,2020-01-01,4,0.06774695376293977,4. object · network · video
-lda,2020-04-01,4,0.042356273643889844,4. object · network · video
-lda,2020-07-01,4,0.05043320032443526,4. object · network · video
-lda,2020-10-01,4,0.0530673510956071,4. object · network · video
-lda,2021-01-01,4,0.04374151786855403,4. object · network · video
-lda,2021-04-01,4,0.052208992607630345,4. object · network · video
-lda,2021-07-01,4,0.05205441237930427,4. object · network · video
-lda,2021-10-01,4,0.05871648184091701,4. object · network · video
-lda,2022-01-01,4,0.03162268683375095,4. object · network · video
-lda,2022-04-01,4,0.05128429846262869,4. object · network · video
-lda,2022-07-01,4,0.03589070911110796,4. object · network · video
-lda,2022-10-01,4,0.03294218779920994,4. object · network · video
-lda,2023-01-01,4,0.04000197612619642,4. object · network · video
-lda,2023-04-01,4,0.042038065118088094,4. object · network · video
-lda,2023-07-01,4,0.046340896835866736,4. object · network · video
-lda,2023-10-01,4,0.04263403936862611,4. object · network · video
-lda,2024-01-01,4,0.028490657104123858,4. object · network · video
-lda,2024-04-01,4,0.04632962287752705,4. object · network · video
-lda,2024-07-01,4,0.03728387459259496,4. object · network · video
-lda,2024-10-01,4,0.03609113498923579,4. object · network · video
-lda,2025-01-01,4,0.032032383234507175,4. object · network · video
-lda,2025-04-01,4,0.043822260758289884,4. object · network · video
-lda,2025-07-01,4,0.0354184945415654,4. object · network · video
-lda,2025-10-01,4,0.04200708979435232,4. object · network · video
-lda,2026-01-01,4,0.04006300448445617,4. object · network · video
-lda,2026-04-01,4,0.03633747869043002,4. object · network · video
-lda,2026-07-01,4,0.028131023401200023,4. object · network · video
-lda,2026-10-01,4,0.02521910621495187,4. object · network · video
-lda,2018-01-01,5,0.054233844982876374,5. language · llm · language model
-lda,2018-04-01,5,0.055059938139928676,5. language · llm · language model
-lda,2018-07-01,5,0.04616323211341613,5. language · llm · language model
-lda,2018-10-01,5,0.04613700443372849,5. language · llm · language model
-lda,2019-01-01,5,0.03930787900197409,5. language · llm · language model
-lda,2019-04-01,5,0.028134986989182407,5. language · llm · language model
-lda,2019-07-01,5,0.05836340007642191,5. language · llm · language model
-lda,2019-10-01,5,0.051232828840885494,5. language · llm · language model
-lda,2020-01-01,5,0.01862338814470311,5. language · llm · language model
-lda,2020-04-01,5,0.03622819298891258,5. language · llm · language model
-lda,2020-07-01,5,0.05787299099922928,5. language · llm · language model
-lda,2020-10-01,5,0.04265711313412861,5. language · llm · language model
-lda,2021-01-01,5,0.04733024430874318,5. language · llm · language model
-lda,2021-04-01,5,0.046690887812762275,5. language · llm · language model
-lda,2021-07-01,5,0.057589082808687984,5. language · llm · language model
-lda,2021-10-01,5,0.03687441590930459,5. language · llm · language model
-lda,2022-01-01,5,0.05207219579461865,5. language · llm · language model
-lda,2022-04-01,5,0.04686524699328819,5. language · llm · language model
-lda,2022-07-01,5,0.04178032621622851,5. language · llm · language model
-lda,2022-10-01,5,0.06938052794689438,5. language · llm · language model
-lda,2023-01-01,5,0.056347105996912346,5. language · llm · language model
-lda,2023-04-01,5,0.051220005081953034,5. language · llm · language model
-lda,2023-07-01,5,0.03351998392971152,5. language · llm · language model
-lda,2023-10-01,5,0.09412046901905936,5. language · llm · language model
-lda,2024-01-01,5,0.09132747440012509,5. language · llm · language model
-lda,2024-04-01,5,0.11083148220493032,5. language · llm · language model
-lda,2024-07-01,5,0.0740097912219734,5. language · llm · language model
-lda,2024-10-01,5,0.09100209755215957,5. language · llm · language model
-lda,2025-01-01,5,0.09904064534685803,5. language · llm · language model
-lda,2025-04-01,5,0.09806400622845184,5. language · llm · language model
-lda,2025-07-01,5,0.09454887268691546,5. language · llm · language model
-lda,2025-10-01,5,0.08122131387126369,5. language · llm · language model
-lda,2026-01-01,5,0.09264906539908477,5. language · llm · language model
-lda,2026-04-01,5,0.07786859308776627,5. language · llm · language model
-lda,2026-07-01,5,0.0765915748387936,5. language · llm · language model
-lda,2026-10-01,5,0.1183822949526558,5. language · llm · language model
-lda,2018-01-01,6,0.3123824344777148,6. data · system · design
-lda,2018-04-01,6,0.2626635239065518,6. data · system · design
-lda,2018-07-01,6,0.3548725192195412,6. data · system · design
-lda,2018-10-01,6,0.32056302892226063,6. data · system · design
-lda,2019-01-01,6,0.30749184038714367,6. data · system · design
-lda,2019-04-01,6,0.2498236283421179,6. data · system · design
-lda,2019-07-01,6,0.3432417209065578,6. data · system · design
-lda,2019-10-01,6,0.3588189882904884,6. data · system · design
-lda,2020-01-01,6,0.28551823136569254,6. data · system · design
-lda,2020-04-01,6,0.35715971475384634,6. data · system · design
-lda,2020-07-01,6,0.3373601930606337,6. data · system · design
-lda,2020-10-01,6,0.30753830371363033,6. data · system · design
-lda,2021-01-01,6,0.26063269929424826,6. data · system · design
-lda,2021-04-01,6,0.3351978387907871,6. data · system · design
-lda,2021-07-01,6,0.3297734938917509,6. data · system · design
-lda,2021-10-01,6,0.3389988279217665,6. data · system · design
-lda,2022-01-01,6,0.3349540219319902,6. data · system · design
-lda,2022-04-01,6,0.32334409394243063,6. data · system · design
-lda,2022-07-01,6,0.32210500218348076,6. data · system · design
-lda,2022-10-01,6,0.30049672564248064,6. data · system · design
-lda,2023-01-01,6,0.3544451401714751,6. data · system · design
-lda,2023-04-01,6,0.2767849056282525,6. data · system · design
-lda,2023-07-01,6,0.35102511269685494,6. data · system · design
-lda,2023-10-01,6,0.3376472126708877,6. data · system · design
-lda,2024-01-01,6,0.34377667811818197,6. data · system · design
-lda,2024-04-01,6,0.3323875946542275,6. data · system · design
-lda,2024-07-01,6,0.34013018845778514,6. data · system · design
-lda,2024-10-01,6,0.3663087867232906,6. data · system · design
-lda,2025-01-01,6,0.38042607219859953,6. data · system · design
-lda,2025-04-01,6,0.32724649787130294,6. data · system · design
-lda,2025-07-01,6,0.2913915147681499,6. data · system · design
-lda,2025-10-01,6,0.32727393715136516,6. data · system · design
-lda,2026-01-01,6,0.270277410349295,6. data · system · design
-lda,2026-04-01,6,0.32537209819170904,6. data · system · design
-lda,2026-07-01,6,0.2820322587239577,6. data · system · design
-lda,2026-10-01,6,0.2726082729126194,6. data · system · design
-lda,2018-01-01,7,0.1432388269398402,7. image · text · train
-lda,2018-04-01,7,0.19716777814273154,7. image · text · train
-lda,2018-07-01,7,0.17806866440346092,7. image · text · train
-lda,2018-10-01,7,0.15891681463042848,7. image · text · train
-lda,2019-01-01,7,0.16510884488088842,7. image · text · train
-lda,2019-04-01,7,0.2197516761045438,7. image · text · train
-lda,2019-07-01,7,0.1376445589268642,7. image · text · train
-lda,2019-10-01,7,0.1767013643088809,7. image · text · train
-lda,2020-01-01,7,0.18840159365704312,7. image · text · train
-lda,2020-04-01,7,0.19867723729173878,7. image · text · train
-lda,2020-07-01,7,0.16324379353138135,7. image · text · train
-lda,2020-10-01,7,0.20270088814688167,7. image · text · train
-lda,2021-01-01,7,0.2364886662900011,7. image · text · train
-lda,2021-04-01,7,0.16936191538545084,7. image · text · train
-lda,2021-07-01,7,0.1297236331453454,7. image · text · train
-lda,2021-10-01,7,0.17305338046450303,7. image · text · train
-lda,2022-01-01,7,0.17711440135029047,7. image · text · train
-lda,2022-04-01,7,0.1579568754277474,7. image · text · train
-lda,2022-07-01,7,0.1452717294297636,7. image · text · train
-lda,2022-10-01,7,0.14449959889518657,7. image · text · train
-lda,2023-01-01,7,0.17897673698818498,7. image · text · train
-lda,2023-04-01,7,0.22122583246308963,7. image · text · train
-lda,2023-07-01,7,0.1604712208200517,7. image · text · train
-lda,2023-10-01,7,0.16213486600230587,7. image · text · train
-lda,2024-01-01,7,0.19317082230315383,7. image · text · train
-lda,2024-04-01,7,0.15472693832887593,7. image · text · train
-lda,2024-07-01,7,0.16876184149111365,7. image · text · train
-lda,2024-10-01,7,0.17179349062530502,7. image · text · train
-lda,2025-01-01,7,0.12738649636554192,7. image · text · train
-lda,2025-04-01,7,0.16745117572482915,7. image · text · train
-lda,2025-07-01,7,0.22177492003977184,7. image · text · train
-lda,2025-10-01,7,0.15296750750190308,7. image · text · train
-lda,2026-01-01,7,0.19964924521842323,7. image · text · train
-lda,2026-04-01,7,0.2071286818279791,7. image · text · train
-lda,2026-07-01,7,0.22838631001134865,7. image · text · train
-lda,2026-10-01,7,0.24343947786752754,7. image · text · train
-lda,2018-01-01,8,0.12752045598733536,8. query · data · graph
-lda,2018-04-01,8,0.08977974258329492,8. query · data · graph
-lda,2018-07-01,8,0.11916983248368902,8. query · data · graph
-lda,2018-10-01,8,0.1069190486593303,8. query · data · graph
-lda,2019-01-01,8,0.14872910025709873,8. query · data · graph
-lda,2019-04-01,8,0.11351257930794231,8. query · data · graph
-lda,2019-07-01,8,0.12536132687430843,8. query · data · graph
-lda,2019-10-01,8,0.11306541322383211,8. query · data · graph
-lda,2020-01-01,8,0.15653330448227917,8. query · data · graph
-lda,2020-04-01,8,0.1301014035215759,8. query · data · graph
-lda,2020-07-01,8,0.12767534763472632,8. query · data · graph
-lda,2020-10-01,8,0.0976177656561938,8. query · data · graph
-lda,2021-01-01,8,0.10375424840941307,8. query · data · graph
-lda,2021-04-01,8,0.13814296754634348,8. query · data · graph
-lda,2021-07-01,8,0.13222951824321524,8. query · data · graph
-lda,2021-10-01,8,0.10094053716522618,8. query · data · graph
-lda,2022-01-01,8,0.12776748461624973,8. query · data · graph
-lda,2022-04-01,8,0.13550279558868256,8. query · data · graph
-lda,2022-07-01,8,0.134736709221331,8. query · data · graph
-lda,2022-10-01,8,0.14675952929307703,8. query · data · graph
-lda,2023-01-01,8,0.11928806899146732,8. query · data · graph
-lda,2023-04-01,8,0.09390523529186502,8. query · data · graph
-lda,2023-07-01,8,0.14020185774233693,8. query · data · graph
-lda,2023-10-01,8,0.12270807117317711,8. query · data · graph
-lda,2024-01-01,8,0.08659107521030983,8. query · data · graph
-lda,2024-04-01,8,0.09265571093153172,8. query · data · graph
-lda,2024-07-01,8,0.1396804326532864,8. query · data · graph
-lda,2024-10-01,8,0.09561461001899589,8. query · data · graph
-lda,2025-01-01,8,0.11474237241376851,8. query · data · graph
-lda,2025-04-01,8,0.1232550274280438,8. query · data · graph
-lda,2025-07-01,8,0.13080330587843958,8. query · data · graph
-lda,2025-10-01,8,0.10510424558962707,8. query · data · graph
-lda,2026-01-01,8,0.10292496601998853,8. query · data · graph
-lda,2026-04-01,8,0.12337268997042516,8. query · data · graph
-lda,2026-07-01,8,0.13223395205585023,8. query · data · graph
-lda,2026-10-01,8,0.09913006182802617,8. query · data · graph
-nmf,2018-01-01,1,0.1461038312479313,1. data · mine · algorithm
-nmf,2018-04-01,1,0.08705435060200219,1. data · mine · algorithm
-nmf,2018-07-01,1,0.12451338616572583,1. data · mine · algorithm
-nmf,2018-10-01,1,0.1572693495223192,1. data · mine · algorithm
-nmf,2019-01-01,1,0.15869323494864052,1. data · mine · algorithm
-nmf,2019-04-01,1,0.12788120404989542,1. data · mine · algorithm
-nmf,2019-07-01,1,0.13833976035400752,1. data · mine · algorithm
-nmf,2019-10-01,1,0.11409211375734503,1. data · mine · algorithm
-nmf,2020-01-01,1,0.11137486916920908,1. data · mine · algorithm
-nmf,2020-04-01,1,0.15166473638558614,1. data · mine · algorithm
-nmf,2020-07-01,1,0.17385782335626063,1. data · mine · algorithm
-nmf,2020-10-01,1,0.12412430865069313,1. data · mine · algorithm
-nmf,2021-01-01,1,0.11101438269026682,1. data · mine · algorithm
-nmf,2021-04-01,1,0.17717946918278596,1. data · mine · algorithm
-nmf,2021-07-01,1,0.1522219468753615,1. data · mine · algorithm
-nmf,2021-10-01,1,0.1461374214758248,1. data · mine · algorithm
-nmf,2022-01-01,1,0.13374675600491473,1. data · mine · algorithm
-nmf,2022-04-01,1,0.11215472421924856,1. data · mine · algorithm
-nmf,2022-07-01,1,0.11228511677190069,1. data · mine · algorithm
-nmf,2022-10-01,1,0.1272628574807627,1. data · mine · algorithm
-nmf,2023-01-01,1,0.15070581878116007,1. data · mine · algorithm
-nmf,2023-04-01,1,0.12473196013537305,1. data · mine · algorithm
-nmf,2023-07-01,1,0.1797286930338238,1. data · mine · algorithm
-nmf,2023-10-01,1,0.07883234952497259,1. data · mine · algorithm
-nmf,2024-01-01,1,0.11459416179906834,1. data · mine · algorithm
-nmf,2024-04-01,1,0.10126915571847381,1. data · mine · algorithm
-nmf,2024-07-01,1,0.09965285839979623,1. data · mine · algorithm
-nmf,2024-10-01,1,0.11104479455396636,1. data · mine · algorithm
-nmf,2025-01-01,1,0.12268532764200606,1. data · mine · algorithm
-nmf,2025-04-01,1,0.10785910604428899,1. data · mine · algorithm
-nmf,2025-07-01,1,0.07458433703826584,1. data · mine · algorithm
-nmf,2025-10-01,1,0.09099544567892275,1. data · mine · algorithm
-nmf,2026-01-01,1,0.06140210688387854,1. data · mine · algorithm
-nmf,2026-04-01,1,0.07728800206036462,1. data · mine · algorithm
-nmf,2026-07-01,1,0.08349815989655657,1. data · mine · algorithm
-nmf,2026-10-01,1,0.09126105323840823,1. data · mine · algorithm
-nmf,2018-01-01,2,0.1498055044810687,2. robot · control · environment
-nmf,2018-04-01,2,0.18246439489794042,2. robot · control · environment
-nmf,2018-07-01,2,0.13813426569337162,2. robot · control · environment
-nmf,2018-10-01,2,0.17691459765000106,2. robot · control · environment
-nmf,2019-01-01,2,0.1809385449260693,2. robot · control · environment
-nmf,2019-04-01,2,0.1691835317996264,2. robot · control · environment
-nmf,2019-07-01,2,0.15785684189456753,2. robot · control · environment
-nmf,2019-10-01,2,0.14730228645373267,2. robot · control · environment
-nmf,2020-01-01,2,0.15497979169770923,2. robot · control · environment
-nmf,2020-04-01,2,0.1588172108081297,2. robot · control · environment
-nmf,2020-07-01,2,0.15401200357005432,2. robot · control · environment
-nmf,2020-10-01,2,0.20519550953267862,2. robot · control · environment
-nmf,2021-01-01,2,0.16511559801175116,2. robot · control · environment
-nmf,2021-04-01,2,0.171368816724651,2. robot · control · environment
-nmf,2021-07-01,2,0.1685335960400753,2. robot · control · environment
-nmf,2021-10-01,2,0.18786157708724258,2. robot · control · environment
-nmf,2022-01-01,2,0.13001967542799148,2. robot · control · environment
-nmf,2022-04-01,2,0.1735182257311039,2. robot · control · environment
-nmf,2022-07-01,2,0.20715601333410763,2. robot · control · environment
-nmf,2022-10-01,2,0.13303617590528086,2. robot · control · environment
-nmf,2023-01-01,2,0.13697729709111472,2. robot · control · environment
-nmf,2023-04-01,2,0.1736467002239007,2. robot · control · environment
-nmf,2023-07-01,2,0.194901562222515,2. robot · control · environment
-nmf,2023-10-01,2,0.08040031258840157,2. robot · control · environment
-nmf,2024-01-01,2,0.17738484414651165,2. robot · control · environment
-nmf,2024-04-01,2,0.14444788343280196,2. robot · control · environment
-nmf,2024-07-01,2,0.088990648846316,2. robot · control · environment
-nmf,2024-10-01,2,0.13321626195941322,2. robot · control · environment
-nmf,2025-01-01,2,0.12306480435940537,2. robot · control · environment
-nmf,2025-04-01,2,0.12115577936508659,2. robot · control · environment
-nmf,2025-07-01,2,0.11622662788498345,2. robot · control · environment
-nmf,2025-10-01,2,0.1684050402630456,2. robot · control · environment
-nmf,2026-01-01,2,0.1448849230739738,2. robot · control · environment
-nmf,2026-04-01,2,0.08606321005391135,2. robot · control · environment
-nmf,2026-07-01,2,0.12969207673469033,2. robot · control · environment
-nmf,2026-10-01,2,0.08617636671164496,2. robot · control · environment
-nmf,2018-01-01,3,0.21517501525518226,3. image · learn · feature
-nmf,2018-04-01,3,0.22618433299812488,3. image · learn · feature
-nmf,2018-07-01,3,0.13967165912381677,3. image · learn · feature
-nmf,2018-10-01,3,0.18052862485258026,3. image · learn · feature
-nmf,2019-01-01,3,0.16118160761959116,3. image · learn · feature
-nmf,2019-04-01,3,0.20046250748495245,3. image · learn · feature
-nmf,2019-07-01,3,0.13167451123132776,3. image · learn · feature
-nmf,2019-10-01,3,0.1627969177077336,3. image · learn · feature
-nmf,2020-01-01,3,0.1809491620706712,3. image · learn · feature
-nmf,2020-04-01,3,0.14306834948121488,3. image · learn · feature
-nmf,2020-07-01,3,0.1428548477038681,3. image · learn · feature
-nmf,2020-10-01,3,0.15421329808465922,3. image · learn · feature
-nmf,2021-01-01,3,0.19572458582210533,3. image · learn · feature
-nmf,2021-04-01,3,0.1463949490457546,3. image · learn · feature
-nmf,2021-07-01,3,0.16095767023170776,3. image · learn · feature
-nmf,2021-10-01,3,0.21521424750454518,3. image · learn · feature
-nmf,2022-01-01,3,0.17299473173566615,3. image · learn · feature
-nmf,2022-04-01,3,0.18257739915959156,3. image · learn · feature
-nmf,2022-07-01,3,0.16602474167047732,3. image · learn · feature
-nmf,2022-10-01,3,0.1718549487274426,3. image · learn · feature
-nmf,2023-01-01,3,0.13133298638198052,3. image · learn · feature
-nmf,2023-04-01,3,0.19777411852292534,3. image · learn · feature
-nmf,2023-07-01,3,0.13366457136524965,3. image · learn · feature
-nmf,2023-10-01,3,0.16225687829141713,3. image · learn · feature
-nmf,2024-01-01,3,0.14329838567248696,3. image · learn · feature
-nmf,2024-04-01,3,0.1460687056748125,3. image · learn · feature
-nmf,2024-07-01,3,0.1396052361567463,3. image · learn · feature
-nmf,2024-10-01,3,0.17086571946795862,3. image · learn · feature
-nmf,2025-01-01,3,0.0966838357912293,3. image · learn · feature
-nmf,2025-04-01,3,0.14081775261836227,3. image · learn · feature
-nmf,2025-07-01,3,0.15980348535781222,3. image · learn · feature
-nmf,2025-10-01,3,0.15751874506719962,3. image · learn · feature
-nmf,2026-01-01,3,0.19453080043137708,3. image · learn · feature
-nmf,2026-04-01,3,0.12360512229521425,3. image · learn · feature
-nmf,2026-07-01,3,0.10791855195377373,3. image · learn · feature
-nmf,2026-10-01,3,0.10775647860268064,3. image · learn · feature
-nmf,2018-01-01,4,0.019039262807553612,4. llm · language model · language
-nmf,2018-04-01,4,0.04887830857652987,4. llm · language model · language
-nmf,2018-07-01,4,0.021585153953650064,4. llm · language model · language
-nmf,2018-10-01,4,0.013156050285852592,4. llm · language model · language
-nmf,2019-01-01,4,0.01399560080782656,4. llm · language model · language
-nmf,2019-04-01,4,0.02799858946923774,4. llm · language model · language
-nmf,2019-07-01,4,0.024177653641206453,4. llm · language model · language
-nmf,2019-10-01,4,0.04039110951314669,4. llm · language model · language
-nmf,2020-01-01,4,0.019512068898196167,4. llm · language model · language
-nmf,2020-04-01,4,0.046916614539059466,4. llm · language model · language
-nmf,2020-07-01,4,0.025875992861641012,4. llm · language model · language
-nmf,2020-10-01,4,0.043052791572052586,4. llm · language model · language
-nmf,2021-01-01,4,0.06340349112869638,4. llm · language model · language
-nmf,2021-04-01,4,0.04503888140015864,4. llm · language model · language
-nmf,2021-07-01,4,0.027231216713173134,4. llm · language model · language
-nmf,2021-10-01,4,0.0518436325765891,4. llm · language model · language
-nmf,2022-01-01,4,0.0449939510261227,4. llm · language model · language
-nmf,2022-04-01,4,0.04899963309726899,4. llm · language model · language
-nmf,2022-07-01,4,0.04416229658104467,4. llm · language model · language
-nmf,2022-10-01,4,0.08608410093829574,4. llm · language model · language
-nmf,2023-01-01,4,0.06951887668137093,4. llm · language model · language
-nmf,2023-04-01,4,0.10307875015243116,4. llm · language model · language
-nmf,2023-07-01,4,0.0739677073154797,4. llm · language model · language
-nmf,2023-10-01,4,0.18902253315511738,4. llm · language model · language
-nmf,2024-01-01,4,0.21544150392580416,4. llm · language model · language
-nmf,2024-04-01,4,0.24586915969518452,4. llm · language model · language
-nmf,2024-07-01,4,0.1811246808801853,4. llm · language model · language
-nmf,2024-10-01,4,0.19909552489207502,4. llm · language model · language
-nmf,2025-01-01,4,0.20715029829105405,4. llm · language model · language
-nmf,2025-04-01,4,0.2276902109942946,4. llm · language model · language
-nmf,2025-07-01,4,0.279027884134628,4. llm · language model · language
-nmf,2025-10-01,4,0.259355099046423,4. llm · language model · language
-nmf,2026-01-01,4,0.21580153000229524,4. llm · language model · language
-nmf,2026-04-01,4,0.30988950407522453,4. llm · language model · language
-nmf,2026-07-01,4,0.3346733412220413,4. llm · language model · language
-nmf,2026-10-01,4,0.32567398286126703,4. llm · language model · language
-nmf,2018-01-01,5,0.11715974605961375,5. attack · security · system
-nmf,2018-04-01,5,0.10522435878738734,5. attack · security · system
-nmf,2018-07-01,5,0.20509947269705417,5. attack · security · system
-nmf,2018-10-01,5,0.11363101531338606,5. attack · security · system
-nmf,2019-01-01,5,0.11389137766920153,5. attack · security · system
-nmf,2019-04-01,5,0.06183180368830764,5. attack · security · system
-nmf,2019-07-01,5,0.1372365544053787,5. attack · security · system
-nmf,2019-10-01,5,0.18913531469462366,5. attack · security · system
-nmf,2020-01-01,5,0.17585575507463574,5. attack · security · system
-nmf,2020-04-01,5,0.12233383119232193,5. attack · security · system
-nmf,2020-07-01,5,0.14964228366929186,5. attack · security · system
-nmf,2020-10-01,5,0.15238016907957927,5. attack · security · system
-nmf,2021-01-01,5,0.0874028034758555,5. attack · security · system
-nmf,2021-04-01,5,0.09655343620472481,5. attack · security · system
-nmf,2021-07-01,5,0.1195805302932219,5. attack · security · system
-nmf,2021-10-01,5,0.15198427966693698,5. attack · security · system
-nmf,2022-01-01,5,0.19210980436368016,5. attack · security · system
-nmf,2022-04-01,5,0.1400958333041923,5. attack · security · system
-nmf,2022-07-01,5,0.1187212529115322,5. attack · security · system
-nmf,2022-10-01,5,0.11436493921652299,5. attack · security · system
-nmf,2023-01-01,5,0.13945246145598728,5. attack · security · system
-nmf,2023-04-01,5,0.12317433845722292,5. attack · security · system
-nmf,2023-07-01,5,0.1268132328382609,5. attack · security · system
-nmf,2023-10-01,5,0.17076805832634778,5. attack · security · system
-nmf,2024-01-01,5,0.13556753609782526,5. attack · security · system
-nmf,2024-04-01,5,0.12674080988141845,5. attack · security · system
-nmf,2024-07-01,5,0.19215460891990985,5. attack · security · system
-nmf,2024-10-01,5,0.15548792523435465,5. attack · security · system
-nmf,2025-01-01,5,0.16813597124147006,5. attack · security · system
-nmf,2025-04-01,5,0.13882243076999198,5. attack · security · system
-nmf,2025-07-01,5,0.09476269129383338,5. attack · security · system
-nmf,2025-10-01,5,0.11518131082660532,5. attack · security · system
-nmf,2026-01-01,5,0.09499884328576617,5. attack · security · system
-nmf,2026-04-01,5,0.11824868776283495,5. attack · security · system
-nmf,2026-07-01,5,0.10117324901336028,5. attack · security · system
-nmf,2026-10-01,5,0.0963320753680871,5. attack · security · system
-nmf,2018-01-01,6,0.15864850502854927,6. language · text · word
-nmf,2018-04-01,6,0.17334726325784694,6. language · text · word
-nmf,2018-07-01,6,0.18382871678549528,6. language · text · word
-nmf,2018-10-01,6,0.1628005305949535,6. language · text · word
-nmf,2019-01-01,6,0.17717840656288567,6. language · text · word
-nmf,2019-04-01,6,0.15025684660579136,6. language · text · word
-nmf,2019-07-01,6,0.221765252146104,6. language · text · word
-nmf,2019-10-01,6,0.14552504264503724,6. language · text · word
-nmf,2020-01-01,6,0.13756900084214546,6. language · text · word
-nmf,2020-04-01,6,0.1564049814067466,6. language · text · word
-nmf,2020-07-01,6,0.18057698822539558,6. language · text · word
-nmf,2020-10-01,6,0.17830872804795372,6. language · text · word
-nmf,2021-01-01,6,0.16743574950099932,6. language · text · word
-nmf,2021-04-01,6,0.18432777005483364,6. language · text · word
-nmf,2021-07-01,6,0.16788494667486395,6. language · text · word
-nmf,2021-10-01,6,0.08341734944867855,6. language · text · word
-nmf,2022-01-01,6,0.14524822278105365,6. language · text · word
-nmf,2022-04-01,6,0.1598405550348324,6. language · text · word
-nmf,2022-07-01,6,0.12970736146995,6. language · text · word
-nmf,2022-10-01,6,0.116225519344775,6. language · text · word
-nmf,2023-01-01,6,0.12940826567106126,6. language · text · word
-nmf,2023-04-01,6,0.10529544217599492,6. language · text · word
-nmf,2023-07-01,6,0.07955965584833416,6. language · text · word
-nmf,2023-10-01,6,0.09481200061106705,6. language · text · word
-nmf,2024-01-01,6,0.10147746229358452,6. language · text · word
-nmf,2024-04-01,6,0.08744176945232622,6. language · text · word
-nmf,2024-07-01,6,0.08287498677097532,6. language · text · word
-nmf,2024-10-01,6,0.06332911582862523,6. language · text · word
-nmf,2025-01-01,6,0.08020583915687778,6. language · text · word
-nmf,2025-04-01,6,0.0595960476179752,6. language · text · word
-nmf,2025-07-01,6,0.077304589647731,6. language · text · word
-nmf,2025-10-01,6,0.042419510927275604,6. language · text · word
-nmf,2026-01-01,6,0.0847080035066077,6. language · text · word
-nmf,2026-04-01,6,0.03460449397127337,6. language · text · word
-nmf,2026-07-01,6,0.0339108479364436,6. language · text · word
-nmf,2026-10-01,6,0.06772791527567901,6. language · text · word
-nmf,2018-01-01,7,0.06595264123201677,7. query · algorithm · index
-nmf,2018-04-01,7,0.10082987736965784,7. query · algorithm · index
-nmf,2018-07-01,7,0.07431132856853608,7. query · algorithm · index
-nmf,2018-10-01,7,0.09865107259593622,7. query · algorithm · index
-nmf,2019-01-01,7,0.10970717628769096,7. query · algorithm · index
-nmf,2019-04-01,7,0.16147083869867715,7. query · algorithm · index
-nmf,2019-07-01,7,0.07524558656802993,7. query · algorithm · index
-nmf,2019-10-01,7,0.08478514493388639,7. query · algorithm · index
-nmf,2020-01-01,7,0.09406524411032507,7. query · algorithm · index
-nmf,2020-04-01,7,0.10547958358319304,7. query · algorithm · index
-nmf,2020-07-01,7,0.07668407909792338,7. query · algorithm · index
-nmf,2020-10-01,7,0.0780256165367208,7. query · algorithm · index
-nmf,2021-01-01,7,0.10933609627250877,7. query · algorithm · index
-nmf,2021-04-01,7,0.11728905912779249,7. query · algorithm · index
-nmf,2021-07-01,7,0.09505811692429567,7. query · algorithm · index
-nmf,2021-10-01,7,0.08540805768910487,7. query · algorithm · index
-nmf,2022-01-01,7,0.09064936490787147,7. query · algorithm · index
-nmf,2022-04-01,7,0.096026178312906,7. query · algorithm · index
-nmf,2022-07-01,7,0.1481062170014645,7. query · algorithm · index
-nmf,2022-10-01,7,0.1319253841382897,7. query · algorithm · index
-nmf,2023-01-01,7,0.1411718667810318,7. query · algorithm · index
-nmf,2023-04-01,7,0.0884224280761534,7. query · algorithm · index
-nmf,2023-07-01,7,0.12470111223445682,7. query · algorithm · index
-nmf,2023-10-01,7,0.10875955013805472,7. query · algorithm · index
-nmf,2024-01-01,7,0.047660095963775295,7. query · algorithm · index
-nmf,2024-04-01,7,0.10316216461229763,7. query · algorithm · index
-nmf,2024-07-01,7,0.08178191647522452,7. query · algorithm · index
-nmf,2024-10-01,7,0.08489008279347265,7. query · algorithm · index
-nmf,2025-01-01,7,0.14336095369372193,7. query · algorithm · index
-nmf,2025-04-01,7,0.13350753703598867,7. query · algorithm · index
-nmf,2025-07-01,7,0.12107303061990513,7. query · algorithm · index
-nmf,2025-10-01,7,0.10165825601154656,7. query · algorithm · index
-nmf,2026-01-01,7,0.11089839149424806,7. query · algorithm · index
-nmf,2026-04-01,7,0.16061408204054045,7. query · algorithm · index
-nmf,2026-07-01,7,0.12483389422473572,7. query · algorithm · index
-nmf,2026-10-01,7,0.09651765955880079,7. query · algorithm · index
-nmf,2018-01-01,8,0.12811549388808424,8. graph · query · database
-nmf,2018-04-01,8,0.0760171135105105,8. graph · query · database
-nmf,2018-07-01,8,0.11285601701235026,8. graph · query · database
-nmf,2018-10-01,8,0.09704875918497119,8. graph · query · database
-nmf,2019-01-01,8,0.08441405117809427,8. graph · query · database
-nmf,2019-04-01,8,0.10091467820351177,8. graph · query · database
-nmf,2019-07-01,8,0.11370383975937809,8. graph · query · database
-nmf,2019-10-01,8,0.11597207029449466,8. graph · query · database
-nmf,2020-01-01,8,0.12569410813710802,8. graph · query · database
-nmf,2020-04-01,8,0.11531469260374835,8. graph · query · database
-nmf,2020-07-01,8,0.09649598151556511,8. graph · query · database
-nmf,2020-10-01,8,0.06469957849566266,8. graph · query · database
-nmf,2021-01-01,8,0.10056729309781674,8. graph · query · database
-nmf,2021-04-01,8,0.061847618259298874,8. graph · query · database
-nmf,2021-07-01,8,0.10853197624730078,8. graph · query · database
-nmf,2021-10-01,8,0.07813343455107792,8. graph · query · database
-nmf,2022-01-01,8,0.09023749375269963,8. graph · query · database
-nmf,2022-04-01,8,0.08678745114085624,8. graph · query · database
-nmf,2022-07-01,8,0.07383700025952303,8. graph · query · database
-nmf,2022-10-01,8,0.1192460742486304,8. graph · query · database
-nmf,2023-01-01,8,0.10143242715629337,8. graph · query · database
-nmf,2023-04-01,8,0.08387626225599852,8. graph · query · database
-nmf,2023-07-01,8,0.08666346514187995,8. graph · query · database
-nmf,2023-10-01,8,0.11514831736462179,8. graph · query · database
-nmf,2024-01-01,8,0.06457601010094387,8. graph · query · database
-nmf,2024-04-01,8,0.04500035153268496,8. graph · query · database
-nmf,2024-07-01,8,0.13381506355084652,8. graph · query · database
-nmf,2024-10-01,8,0.08207057527013426,8. graph · query · database
-nmf,2025-01-01,8,0.058712969824235434,8. graph · query · database
-nmf,2025-04-01,8,0.07055113555401166,8. graph · query · database
-nmf,2025-07-01,8,0.07721735402284098,8. graph · query · database
-nmf,2025-10-01,8,0.06446659217898151,8. graph · query · database
-nmf,2026-01-01,8,0.09277540132185347,8. graph · query · database
-nmf,2026-04-01,8,0.08968689774063647,8. graph · query · database
-nmf,2026-07-01,8,0.08429987901839853,8. graph · query · database
-nmf,2026-10-01,8,0.12855446838343226,8. graph · query · database
-lsa,2018-01-01,1,0.5068729962960093,1. data · learn · system
-lsa,2018-04-01,1,0.5352657678023482,1. data · learn · system
-lsa,2018-07-01,1,0.5167449543808244,1. data · learn · system
-lsa,2018-10-01,1,0.5049872253774657,1. data · learn · system
-lsa,2019-01-01,1,0.5315656896406792,1. data · learn · system
-lsa,2019-04-01,1,0.5289898432653453,1. data · learn · system
-lsa,2019-07-01,1,0.5105034527029182,1. data · learn · system
-lsa,2019-10-01,1,0.5090882313406556,1. data · learn · system
-lsa,2020-01-01,1,0.4940016308179323,1. data · learn · system
-lsa,2020-04-01,1,0.5325391137796045,1. data · learn · system
-lsa,2020-07-01,1,0.4995786377139806,1. data · learn · system
-lsa,2020-10-01,1,0.5007166043061009,1. data · learn · system
-lsa,2021-01-01,1,0.5310892769388278,1. data · learn · system
-lsa,2021-04-01,1,0.5107938782879471,1. data · learn · system
-lsa,2021-07-01,1,0.4887454222587347,1. data · learn · system
-lsa,2021-10-01,1,0.5063758780015323,1. data · learn · system
-lsa,2022-01-01,1,0.49994149299297574,1. data · learn · system
-lsa,2022-04-01,1,0.5314797558663691,1. data · learn · system
-lsa,2022-07-01,1,0.5081506274475899,1. data · learn · system
-lsa,2022-10-01,1,0.50160195225312,1. data · learn · system
-lsa,2023-01-01,1,0.5050127556638052,1. data · learn · system
-lsa,2023-04-01,1,0.4907896307384238,1. data · learn · system
-lsa,2023-07-01,1,0.48100986542058766,1. data · learn · system
-lsa,2023-10-01,1,0.5105278486406865,1. data · learn · system
-lsa,2024-01-01,1,0.47780172049908315,1. data · learn · system
-lsa,2024-04-01,1,0.4767111512540599,1. data · learn · system
-lsa,2024-07-01,1,0.4881291314595192,1. data · learn · system
-lsa,2024-10-01,1,0.4657873829927683,1. data · learn · system
-lsa,2025-01-01,1,0.47143458626284346,1. data · learn · system
-lsa,2025-04-01,1,0.4702396778205878,1. data · learn · system
-lsa,2025-07-01,1,0.5011532538607869,1. data · learn · system
-lsa,2025-10-01,1,0.4693784430748404,1. data · learn · system
-lsa,2026-01-01,1,0.5090208949612124,1. data · learn · system
-lsa,2026-04-01,1,0.48880419481997395,1. data · learn · system
-lsa,2026-07-01,1,0.4868640848820439,1. data · learn · system
-lsa,2026-10-01,1,0.5157735174437642,1. data · learn · system
-lsa,2018-01-01,2,0.08955542652536935,2. robot · control · environment
-lsa,2018-04-01,2,0.10243070011365107,2. robot · control · environment
-lsa,2018-07-01,2,0.0731324010803633,2. robot · control · environment
-lsa,2018-10-01,2,0.1017679582487742,2. robot · control · environment
-lsa,2019-01-01,2,0.09954619995102613,2. robot · control · environment
-lsa,2019-04-01,2,0.09614963392494887,2. robot · control · environment
-lsa,2019-07-01,2,0.08069603308938364,2. robot · control · environment
-lsa,2019-10-01,2,0.0848665690950146,2. robot · control · environment
-lsa,2020-01-01,2,0.09238533971697918,2. robot · control · environment
-lsa,2020-04-01,2,0.08188692947332762,2. robot · control · environment
-lsa,2020-07-01,2,0.0857116658166173,2. robot · control · environment
-lsa,2020-10-01,2,0.09972542316786806,2. robot · control · environment
-lsa,2021-01-01,2,0.09160961426359332,2. robot · control · environment
-lsa,2021-04-01,2,0.09027016667442737,2. robot · control · environment
-lsa,2021-07-01,2,0.08569263170834505,2. robot · control · environment
-lsa,2021-10-01,2,0.0874284614186676,2. robot · control · environment
-lsa,2022-01-01,2,0.07100943127855903,2. robot · control · environment
-lsa,2022-04-01,2,0.08061946867242847,2. robot · control · environment
-lsa,2022-07-01,2,0.10669164325822571,2. robot · control · environment
-lsa,2022-10-01,2,0.08176568639132811,2. robot · control · environment
-lsa,2023-01-01,2,0.07856846067150465,2. robot · control · environment
-lsa,2023-04-01,2,0.08135120753805936,2. robot · control · environment
-lsa,2023-07-01,2,0.09925261660393753,2. robot · control · environment
-lsa,2023-10-01,2,0.05086625255444482,2. robot · control · environment
-lsa,2024-01-01,2,0.0895103546181479,2. robot · control · environment
-lsa,2024-04-01,2,0.07238775060959957,2. robot · control · environment
-lsa,2024-07-01,2,0.045187686889223436,2. robot · control · environment
-lsa,2024-10-01,2,0.07679470952917157,2. robot · control · environment
-lsa,2025-01-01,2,0.053144309685410264,2. robot · control · environment
-lsa,2025-04-01,2,0.06488630017715903,2. robot · control · environment
-lsa,2025-07-01,2,0.06155115649075531,2. robot · control · environment
-lsa,2025-10-01,2,0.08822111426642137,2. robot · control · environment
-lsa,2026-01-01,2,0.08164533419139546,2. robot · control · environment
-lsa,2026-04-01,2,0.051219452743635416,2. robot · control · environment
-lsa,2026-07-01,2,0.06693425255307646,2. robot · control · environment
-lsa,2026-10-01,2,0.05897506740400974,2. robot · control · environment
-lsa,2018-01-01,3,0.09944533590911907,3. query · database · data
-lsa,2018-04-01,3,0.07491899718439592,3. query · database · data
-lsa,2018-07-01,3,0.0975347438835973,3. query · database · data
-lsa,2018-10-01,3,0.08935732360004693,3. query · database · data
-lsa,2019-01-01,3,0.10312658129715754,3. query · database · data
-lsa,2019-04-01,3,0.07108141271478569,3. query · database · data
-lsa,2019-07-01,3,0.09856548387782035,3. query · database · data
-lsa,2019-10-01,3,0.10855102227876776,3. query · database · data
-lsa,2020-01-01,3,0.10640588550880802,3. query · database · data
-lsa,2020-04-01,3,0.10927402629751572,3. query · database · data
-lsa,2020-07-01,3,0.09887098830335554,3. query · database · data
-lsa,2020-10-01,3,0.07977901752731652,3. query · database · data
-lsa,2021-01-01,3,0.08026691671899994,3. query · database · data
-lsa,2021-04-01,3,0.10356703283128468,3. query · database · data
-lsa,2021-07-01,3,0.11420338827976424,3. query · database · data
-lsa,2021-10-01,3,0.07982867088286968,3. query · database · data
-lsa,2022-01-01,3,0.09383091760940203,3. query · database · data
-lsa,2022-04-01,3,0.1110221111392578,3. query · database · data
-lsa,2022-07-01,3,0.10810185830289953,3. query · database · data
-lsa,2022-10-01,3,0.0994878290020561,3. query · database · data
-lsa,2023-01-01,3,0.09248028438341353,3. query · database · data
-lsa,2023-04-01,3,0.07715976016029746,3. query · database · data
-lsa,2023-07-01,3,0.10080329419302725,3. query · database · data
-lsa,2023-10-01,3,0.08948737204269955,3. query · database · data
-lsa,2024-01-01,3,0.08837208809459576,3. query · database · data
-lsa,2024-04-01,3,0.08388589224399927,3. query · database · data
-lsa,2024-07-01,3,0.09116158353882495,3. query · database · data
-lsa,2024-10-01,3,0.08084268351597698,3. query · database · data
-lsa,2025-01-01,3,0.08795133589020249,3. query · database · data
-lsa,2025-04-01,3,0.08263282494941614,3. query · database · data
-lsa,2025-07-01,3,0.07519008168580131,3. query · database · data
-lsa,2025-10-01,3,0.08013695739420176,3. query · database · data
-lsa,2026-01-01,3,0.07437841196012047,3. query · database · data
-lsa,2026-04-01,3,0.08452486175883692,3. query · database · data
-lsa,2026-07-01,3,0.09432324886782438,3. query · database · data
-lsa,2026-10-01,3,0.07220894763862878,3. query · database · data
-lsa,2018-01-01,4,0.10445498326560904,4. attack · network · security
-lsa,2018-04-01,4,0.09568543052356798,4. attack · network · security
-lsa,2018-07-01,4,0.10908278114450888,4. attack · network · security
-lsa,2018-10-01,4,0.12131541344623437,4. attack · network · security
-lsa,2019-01-01,4,0.08014741257141257,4. attack · network · security
-lsa,2019-04-01,4,0.11281015391246844,4. attack · network · security
-lsa,2019-07-01,4,0.08768856701327762,4. attack · network · security
-lsa,2019-10-01,4,0.08492227708691634,4. attack · network · security
-lsa,2020-01-01,4,0.11080111410449704,4. attack · network · security
-lsa,2020-04-01,4,0.07309310346246736,4. attack · network · security
-lsa,2020-07-01,4,0.09084004440299003,4. attack · network · security
-lsa,2020-10-01,4,0.08849821059992663,4. attack · network · security
-lsa,2021-01-01,4,0.09047641494011756,4. attack · network · security
-lsa,2021-04-01,4,0.07080037523328639,4. attack · network · security
-lsa,2021-07-01,4,0.07715642291739233,4. attack · network · security
-lsa,2021-10-01,4,0.09579255609210857,4. attack · network · security
-lsa,2022-01-01,4,0.09737565084396423,4. attack · network · security
-lsa,2022-04-01,4,0.08290131908531045,4. attack · network · security
-lsa,2022-07-01,4,0.06744667516539071,4. attack · network · security
-lsa,2022-10-01,4,0.08764417029229805,4. attack · network · security
-lsa,2023-01-01,4,0.0817925570254429,4. attack · network · security
-lsa,2023-04-01,4,0.07819541687679477,4. attack · network · security
-lsa,2023-07-01,4,0.06303915180551006,4. attack · network · security
-lsa,2023-10-01,4,0.06801790877377721,4. attack · network · security
-lsa,2024-01-01,4,0.05503443815874164,4. attack · network · security
-lsa,2024-04-01,4,0.040050685939769085,4. attack · network · security
-lsa,2024-07-01,4,0.07270515371505347,4. attack · network · security
-lsa,2024-10-01,4,0.04566414907083274,4. attack · network · security
-lsa,2025-01-01,4,0.06128220689921764,4. attack · network · security
-lsa,2025-04-01,4,0.05165940481121432,4. attack · network · security
-lsa,2025-07-01,4,0.032669399192739215,4. attack · network · security
-lsa,2025-10-01,4,0.04825171377670571,4. attack · network · security
-lsa,2026-01-01,4,0.046504615898739596,4. attack · network · security
-lsa,2026-04-01,4,0.04444622072020948,4. attack · network · security
-lsa,2026-07-01,4,0.02176555793174549,4. attack · network · security
-lsa,2026-10-01,4,0.031047982154224753,4. attack · network · security
-lsa,2018-01-01,5,0.05441952334245872,5. attack · security · llm
-lsa,2018-04-01,5,0.05354706569509677,5. attack · security · llm
-lsa,2018-07-01,5,0.07490693998418836,5. attack · security · llm
-lsa,2018-10-01,5,0.06503898141118354,5. attack · security · llm
-lsa,2019-01-01,5,0.051867785807706034,5. attack · security · llm
-lsa,2019-04-01,5,0.04610837356970734,5. attack · security · llm
-lsa,2019-07-01,5,0.06978464778224729,5. attack · security · llm
-lsa,2019-10-01,5,0.060108228594677654,5. attack · security · llm
-lsa,2020-01-01,5,0.05177855339592617,5. attack · security · llm
-lsa,2020-04-01,5,0.03971751893208967,5. attack · security · llm
-lsa,2020-07-01,5,0.06717437414900192,5. attack · security · llm
-lsa,2020-10-01,5,0.056020607707273504,5. attack · security · llm
-lsa,2021-01-01,5,0.04429517352876409,5. attack · security · llm
-lsa,2021-04-01,5,0.051452875357370455,5. attack · security · llm
-lsa,2021-07-01,5,0.07172328036088615,5. attack · security · llm
-lsa,2021-10-01,5,0.049661695732067815,5. attack · security · llm
-lsa,2022-01-01,5,0.07506983138427838,5. attack · security · llm
-lsa,2022-04-01,5,0.044702448335579126,5. attack · security · llm
-lsa,2022-07-01,5,0.057964771904215326,5. attack · security · llm
-lsa,2022-10-01,5,0.06540513948093876,5. attack · security · llm
-lsa,2023-01-01,5,0.07068913596255631,5. attack · security · llm
-lsa,2023-04-01,5,0.05897735566455512,5. attack · security · llm
-lsa,2023-07-01,5,0.050379265032773075,5. attack · security · llm
-lsa,2023-10-01,5,0.09373590350930319,5. attack · security · llm
-lsa,2024-01-01,5,0.0933474890065132,5. attack · security · llm
-lsa,2024-04-01,5,0.08573573749963234,5. attack · security · llm
-lsa,2024-07-01,5,0.10535742687869537,5. attack · security · llm
-lsa,2024-10-01,5,0.08144421980401137,5. attack · security · llm
-lsa,2025-01-01,5,0.10746399266125585,5. attack · security · llm
-lsa,2025-04-01,5,0.08887564165199931,5. attack · security · llm
-lsa,2025-07-01,5,0.07101143760479016,5. attack · security · llm
-lsa,2025-10-01,5,0.08034165183253221,5. attack · security · llm
-lsa,2026-01-01,5,0.07505031546083323,5. attack · security · llm
-lsa,2026-04-01,5,0.08845534949504703,5. attack · security · llm
-lsa,2026-07-01,5,0.08734212743636575,5. attack · security · llm
-lsa,2026-10-01,5,0.07986724253366759,5. attack · security · llm
-lsa,2018-01-01,6,0.017414777275295747,6. llm · large language · language model
-lsa,2018-04-01,6,0.022537664788543448,6. llm · large language · language model
-lsa,2018-07-01,6,0.012153789201445499,6. llm · large language · language model
-lsa,2018-10-01,6,0.02060071427928521,6. llm · large language · language model
-lsa,2019-01-01,6,0.019242097651802816,6. llm · large language · language model
-lsa,2019-04-01,6,0.021463629563825432,6. llm · large language · language model
-lsa,2019-07-01,6,0.02208862047096591,6. llm · large language · language model
-lsa,2019-10-01,6,0.029521861058281078,6. llm · large language · language model
-lsa,2020-01-01,6,0.02534377096571751,6. llm · large language · language model
-lsa,2020-04-01,6,0.019527802475836353,6. llm · large language · language model
-lsa,2020-07-01,6,0.019514435556751374,6. llm · large language · language model
-lsa,2020-10-01,6,0.027425069590583204,6. llm · large language · language model
-lsa,2021-01-01,6,0.024347990579859417,6. llm · large language · language model
-lsa,2021-04-01,6,0.023647695257647903,6. llm · large language · language model
-lsa,2021-07-01,6,0.02484198073948506,6. llm · large language · language model
-lsa,2021-10-01,6,0.027063159855265737,6. llm · large language · language model
-lsa,2022-01-01,6,0.03043392523825837,6. llm · large language · language model
-lsa,2022-04-01,6,0.03026139470216802,6. llm · large language · language model
-lsa,2022-07-01,6,0.02763752266842147,6. llm · large language · language model
-lsa,2022-10-01,6,0.03187840118234949,6. llm · large language · language model
-lsa,2023-01-01,6,0.03244876523943531,6. llm · large language · language model
-lsa,2023-04-01,6,0.05148838151370845,6. llm · large language · language model
-lsa,2023-07-01,6,0.05355025561658103,6. llm · large language · language model
-lsa,2023-10-01,6,0.08346816201015808,6. llm · large language · language model
-lsa,2024-01-01,6,0.07619404570772965,6. llm · large language · language model
-lsa,2024-04-01,6,0.09958915691027186,6. llm · large language · language model
-lsa,2024-07-01,6,0.0868510413049173,6. llm · large language · language model
-lsa,2024-10-01,6,0.10497897049659813,6. llm · large language · language model
-lsa,2025-01-01,6,0.11087485917258603,6. llm · large language · language model
-lsa,2025-04-01,6,0.11675882545792973,6. llm · large language · language model
-lsa,2025-07-01,6,0.1328537512437795,6. llm · large language · language model
-lsa,2025-10-01,6,0.12269794130614421,6. llm · large language · language model
-lsa,2026-01-01,6,0.11821492568500444,6. llm · large language · language model
-lsa,2026-04-01,6,0.14034924804328608,6. llm · large language · language model
-lsa,2026-07-01,6,0.13244758442766455,6. llm · large language · language model
-lsa,2026-10-01,6,0.11919877585032221,6. llm · large language · language model
-lsa,2018-01-01,7,0.08652985419283678,7. object · information · visual
-lsa,2018-04-01,7,0.05958266364368951,7. object · information · visual
-lsa,2018-07-01,7,0.0673346705559545,7. object · information · visual
-lsa,2018-10-01,7,0.053659457403579254,7. object · information · visual
-lsa,2019-01-01,7,0.07321877797754323,7. object · information · visual
-lsa,2019-04-01,7,0.06313688836895041,7. object · information · visual
-lsa,2019-07-01,7,0.08629753129280063,7. object · information · visual
-lsa,2019-10-01,7,0.07173486149455524,7. object · information · visual
-lsa,2020-01-01,7,0.07267783035838252,7. object · information · visual
-lsa,2020-04-01,7,0.07244509768352968,7. object · information · visual
-lsa,2020-07-01,7,0.08875838593333436,7. object · information · visual
-lsa,2020-10-01,7,0.09330025197601861,7. object · information · visual
-lsa,2021-01-01,7,0.05906988493016779,7. object · information · visual
-lsa,2021-04-01,7,0.08609751473508406,7. object · information · visual
-lsa,2021-07-01,7,0.08644321521007887,7. object · information · visual
-lsa,2021-10-01,7,0.08070363577466727,7. object · information · visual
-lsa,2022-01-01,7,0.06558719892856778,7. object · information · visual
-lsa,2022-04-01,7,0.06463429245665209,7. object · information · visual
-lsa,2022-07-01,7,0.054703910546433414,7. object · information · visual
-lsa,2022-10-01,7,0.05751940030971096,7. object · information · visual
-lsa,2023-01-01,7,0.07358610398889924,7. object · information · visual
-lsa,2023-04-01,7,0.08378274506834349,7. object · information · visual
-lsa,2023-07-01,7,0.08549812071878794,7. object · information · visual
-lsa,2023-10-01,7,0.05482572022771743,7. object · information · visual
-lsa,2024-01-01,7,0.05662995163302001,7. object · information · visual
-lsa,2024-04-01,7,0.075210421796484,7. object · information · visual
-lsa,2024-07-01,7,0.06930959637321667,7. object · information · visual
-lsa,2024-10-01,7,0.0802098675811131,7. object · information · visual
-lsa,2025-01-01,7,0.06033756929998034,7. object · information · visual
-lsa,2025-04-01,7,0.08018951806552661,7. object · information · visual
-lsa,2025-07-01,7,0.07317956545368061,7. object · information · visual
-lsa,2025-10-01,7,0.059060799557399485,7. object · information · visual
-lsa,2026-01-01,7,0.05263940176306049,7. object · information · visual
-lsa,2026-04-01,7,0.04922828444021513,7. object · information · visual
-lsa,2026-07-01,7,0.054084882304004496,7. object · information · visual
-lsa,2026-10-01,7,0.055675959178937945,7. object · information · visual
-lsa,2018-01-01,8,0.04130710319330181,8. privacy · data · learn
-lsa,2018-04-01,8,0.05603171024870714,8. privacy · data · learn
-lsa,2018-07-01,8,0.04910971976911775,8. privacy · data · learn
-lsa,2018-10-01,8,0.043272926233430736,8. privacy · data · learn
-lsa,2019-01-01,8,0.04128545510267257,8. privacy · data · learn
-lsa,2019-04-01,8,0.060260064679968486,8. privacy · data · learn
-lsa,2019-07-01,8,0.04437566377058645,8. privacy · data · learn
-lsa,2019-10-01,8,0.05120694905113173,8. privacy · data · learn
-lsa,2020-01-01,8,0.046605875131757374,8. privacy · data · learn
-lsa,2020-04-01,8,0.07151640789562912,8. privacy · data · learn
-lsa,2020-07-01,8,0.04955146812396893,8. privacy · data · learn
-lsa,2020-10-01,8,0.054534815124912435,8. privacy · data · learn
-lsa,2021-01-01,8,0.07884472809967015,8. privacy · data · learn
-lsa,2021-04-01,8,0.06337046162295214,8. privacy · data · learn
-lsa,2021-07-01,8,0.05119365852531355,8. privacy · data · learn
-lsa,2021-10-01,8,0.07314594224282119,8. privacy · data · learn
-lsa,2022-01-01,8,0.06675155172399451,8. privacy · data · learn
-lsa,2022-04-01,8,0.05437920974223495,8. privacy · data · learn
-lsa,2022-07-01,8,0.06930299070682402,8. privacy · data · learn
-lsa,2022-10-01,8,0.07469742108819843,8. privacy · data · learn
-lsa,2023-01-01,8,0.06542193706494284,8. privacy · data · learn
-lsa,2023-04-01,8,0.07825550243981767,8. privacy · data · learn
-lsa,2023-07-01,8,0.06646743060879544,8. privacy · data · learn
-lsa,2023-10-01,8,0.04907083224121318,8. privacy · data · learn
-lsa,2024-01-01,8,0.06310991228216868,8. privacy · data · learn
-lsa,2024-04-01,8,0.0664292037461841,8. privacy · data · learn
-lsa,2024-07-01,8,0.04129837984054958,8. privacy · data · learn
-lsa,2024-10-01,8,0.06427801700952766,8. privacy · data · learn
-lsa,2025-01-01,8,0.04751114012850393,8. privacy · data · learn
-lsa,2025-04-01,8,0.044757807066167124,8. privacy · data · learn
-lsa,2025-07-01,8,0.052391354467667094,8. privacy · data · learn
-lsa,2025-10-01,8,0.05191137879175486,8. privacy · data · learn
-lsa,2026-01-01,8,0.04254610007963381,8. privacy · data · learn
-lsa,2026-04-01,8,0.052972387978796026,8. privacy · data · learn
-lsa,2026-07-01,8,0.05623826159727494,8. privacy · data · learn
-lsa,2026-10-01,8,0.06725250779644472,8. privacy · data · learn
+lda,2018-01-01,1,0.16145009997789336,1. image · data · domain
+lda,2018-04-01,1,0.15659134043886405,1. image · data · domain
+lda,2018-07-01,1,0.20673043265743488,1. image · data · domain
+lda,2018-10-01,1,0.1833090279962093,1. image · data · domain
+lda,2019-01-01,1,0.1740312365811515,1. image · data · domain
+lda,2019-04-01,1,0.1983404989854936,1. image · data · domain
+lda,2019-07-01,1,0.1741203989209965,1. image · data · domain
+lda,2019-10-01,1,0.1388518019490009,1. image · data · domain
+lda,2020-01-01,1,0.18916199629020966,1. image · data · domain
+lda,2020-04-01,1,0.19934866614508884,1. image · data · domain
+lda,2020-07-01,1,0.19022552603640908,1. image · data · domain
+lda,2020-10-01,1,0.2163595340939235,1. image · data · domain
+lda,2021-01-01,1,0.2008036708021954,1. image · data · domain
+lda,2021-04-01,1,0.17285127533060834,1. image · data · domain
+lda,2021-07-01,1,0.15828305717813657,1. image · data · domain
+lda,2021-10-01,1,0.22173037486656794,1. image · data · domain
+lda,2022-01-01,1,0.19572148990886018,1. image · data · domain
+lda,2022-04-01,1,0.21700292881166355,1. image · data · domain
+lda,2022-07-01,1,0.21710796741146263,1. image · data · domain
+lda,2022-10-01,1,0.187882262966858,1. image · data · domain
+lda,2023-01-01,1,0.1931625992158646,1. image · data · domain
+lda,2023-04-01,1,0.2875737382964685,1. image · data · domain
+lda,2023-07-01,1,0.18919132174292436,1. image · data · domain
+lda,2023-10-01,1,0.22498285643700067,1. image · data · domain
+lda,2024-01-01,1,0.20598865544616787,1. image · data · domain
+lda,2024-04-01,1,0.21953245122316936,1. image · data · domain
+lda,2024-07-01,1,0.21357796370587606,1. image · data · domain
+lda,2024-10-01,1,0.22265906454124254,1. image · data · domain
+lda,2025-01-01,1,0.19423959405776967,1. image · data · domain
+lda,2025-04-01,1,0.2228792000371635,1. image · data · domain
+lda,2025-07-01,1,0.26952473191858,1. image · data · domain
+lda,2025-10-01,1,0.224449098832772,1. image · data · domain
+lda,2026-01-01,1,0.24095501110754516,1. image · data · domain
+lda,2026-04-01,1,0.24232267461826498,1. image · data · domain
+lda,2026-07-01,1,0.2708269357826353,1. image · data · domain
+lda,2026-10-01,1,0.29601663336775824,1. image · data · domain
+lda,2018-01-01,2,0.16038531505145395,2. data · query · graph
+lda,2018-04-01,2,0.10468783179420309,2. data · query · graph
+lda,2018-07-01,2,0.13704198100584328,2. data · query · graph
+lda,2018-10-01,2,0.12347421062361574,2. data · query · graph
+lda,2019-01-01,2,0.1566593625728965,2. data · query · graph
+lda,2019-04-01,2,0.15827193615984336,2. data · query · graph
+lda,2019-07-01,2,0.1614638860919025,2. data · query · graph
+lda,2019-10-01,2,0.16108216723837146,2. data · query · graph
+lda,2020-01-01,2,0.15019890646979162,2. data · query · graph
+lda,2020-04-01,2,0.1804756719396408,2. data · query · graph
+lda,2020-07-01,2,0.19629380113300454,2. data · query · graph
+lda,2020-10-01,2,0.12710055212335497,2. data · query · graph
+lda,2021-01-01,2,0.1372274689655624,2. data · query · graph
+lda,2021-04-01,2,0.1770115720042176,2. data · query · graph
+lda,2021-07-01,2,0.1848246248898602,2. data · query · graph
+lda,2021-10-01,2,0.14120680232060365,2. data · query · graph
+lda,2022-01-01,2,0.13772170087831714,2. data · query · graph
+lda,2022-04-01,2,0.1650384708568086,2. data · query · graph
+lda,2022-07-01,2,0.16779000995574184,2. data · query · graph
+lda,2022-10-01,2,0.18086410860900384,2. data · query · graph
+lda,2023-01-01,2,0.15843257401456629,2. data · query · graph
+lda,2023-04-01,2,0.12581135835740023,2. data · query · graph
+lda,2023-07-01,2,0.18797970945629255,2. data · query · graph
+lda,2023-10-01,2,0.14254743711274787,2. data · query · graph
+lda,2024-01-01,2,0.10362724894919317,2. data · query · graph
+lda,2024-04-01,2,0.12546035713769227,2. data · query · graph
+lda,2024-07-01,2,0.15034451303142796,2. data · query · graph
+lda,2024-10-01,2,0.13021023244025454,2. data · query · graph
+lda,2025-01-01,2,0.17391027664013228,2. data · query · graph
+lda,2025-04-01,2,0.15704685750070077,2. data · query · graph
+lda,2025-07-01,2,0.1484286972272824,2. data · query · graph
+lda,2025-10-01,2,0.14739686807711402,2. data · query · graph
+lda,2026-01-01,2,0.12596983015366342,2. data · query · graph
+lda,2026-04-01,2,0.1506840071995296,2. data · query · graph
+lda,2026-07-01,2,0.1545598162429035,2. data · query · graph
+lda,2026-10-01,2,0.1418319435621302,2. data · query · graph
+lda,2018-01-01,3,0.06221467832828728,3. human · estimation · robot
+lda,2018-04-01,3,0.06868694168798205,3. human · estimation · robot
+lda,2018-07-01,3,0.03476722273678465,3. human · estimation · robot
+lda,2018-10-01,3,0.021005248832839815,3. human · estimation · robot
+lda,2019-01-01,3,0.03604738166494968,3. human · estimation · robot
+lda,2019-04-01,3,0.04140635232732564,3. human · estimation · robot
+lda,2019-07-01,3,0.056999816476065814,3. human · estimation · robot
+lda,2019-10-01,3,0.03547775527048452,3. human · estimation · robot
+lda,2020-01-01,3,0.0400142062788727,3. human · estimation · robot
+lda,2020-04-01,3,0.03407498056112071,3. human · estimation · robot
+lda,2020-07-01,3,0.048166314482221216,3. human · estimation · robot
+lda,2020-10-01,3,0.04898211685981586,3. human · estimation · robot
+lda,2021-01-01,3,0.03154500055922511,3. human · estimation · robot
+lda,2021-04-01,3,0.04973796669843829,3. human · estimation · robot
+lda,2021-07-01,3,0.05574373337306255,3. human · estimation · robot
+lda,2021-10-01,3,0.0349235855119613,3. human · estimation · robot
+lda,2022-01-01,3,0.02917621654477727,3. human · estimation · robot
+lda,2022-04-01,3,0.04278012708105548,3. human · estimation · robot
+lda,2022-07-01,3,0.05073329737276099,3. human · estimation · robot
+lda,2022-10-01,3,0.026041851796936927,3. human · estimation · robot
+lda,2023-01-01,3,0.03879489238596856,3. human · estimation · robot
+lda,2023-04-01,3,0.04340313285655678,3. human · estimation · robot
+lda,2023-07-01,3,0.040049569800248985,3. human · estimation · robot
+lda,2023-10-01,3,0.02527552712567735,3. human · estimation · robot
+lda,2024-01-01,3,0.0383674633148967,3. human · estimation · robot
+lda,2024-04-01,3,0.04374624269800704,3. human · estimation · robot
+lda,2024-07-01,3,0.037431116909899004,3. human · estimation · robot
+lda,2024-10-01,3,0.034287640410620226,3. human · estimation · robot
+lda,2025-01-01,3,0.028946234560269832,3. human · estimation · robot
+lda,2025-04-01,3,0.02207246223969822,3. human · estimation · robot
+lda,2025-07-01,3,0.018168794594936435,3. human · estimation · robot
+lda,2025-10-01,3,0.025022833785729955,3. human · estimation · robot
+lda,2026-01-01,3,0.01905349565910825,3. human · estimation · robot
+lda,2026-04-01,3,0.014772347078995664,3. human · estimation · robot
+lda,2026-07-01,3,0.0330579943475092,3. human · estimation · robot
+lda,2026-10-01,3,0.021637398103924507,3. human · estimation · robot
+lda,2018-01-01,4,0.039439574246009045,4. translation · language · machine
+lda,2018-04-01,4,0.03413777516011981,4. translation · language · machine
+lda,2018-07-01,4,0.04606079661909696,4. translation · language · machine
+lda,2018-10-01,4,0.03807605843620454,4. translation · language · machine
+lda,2019-01-01,4,0.023606915961305482,4. translation · language · machine
+lda,2019-04-01,4,0.015292118579019374,4. translation · language · machine
+lda,2019-07-01,4,0.02715250596057699,4. translation · language · machine
+lda,2019-10-01,4,0.05391759059307723,4. translation · language · machine
+lda,2020-01-01,4,0.050153651724141296,4. translation · language · machine
+lda,2020-04-01,4,0.039448992750318546,4. translation · language · machine
+lda,2020-07-01,4,0.035207369465520125,4. translation · language · machine
+lda,2020-10-01,4,0.014418866645289834,4. translation · language · machine
+lda,2021-01-01,4,0.02028298931948075,4. translation · language · machine
+lda,2021-04-01,4,0.033972045382408805,4. translation · language · machine
+lda,2021-07-01,4,0.03409125825974209,4. translation · language · machine
+lda,2021-10-01,4,0.02707690365007628,4. translation · language · machine
+lda,2022-01-01,4,0.03342282682929536,4. translation · language · machine
+lda,2022-04-01,4,0.04388307497191734,4. translation · language · machine
+lda,2022-07-01,4,0.029309338180614417,4. translation · language · machine
+lda,2022-10-01,4,0.026264474857549826,4. translation · language · machine
+lda,2023-01-01,4,0.03165072803099623,4. translation · language · machine
+lda,2023-04-01,4,0.007541975517707276,4. translation · language · machine
+lda,2023-07-01,4,0.005877513233280145,4. translation · language · machine
+lda,2023-10-01,4,0.020062686430152035,4. translation · language · machine
+lda,2024-01-01,4,0.019557907228582035,4. translation · language · machine
+lda,2024-04-01,4,0.019704722650723695,4. translation · language · machine
+lda,2024-07-01,4,0.018665717618501453,4. translation · language · machine
+lda,2024-10-01,4,0.01915099956217232,4. translation · language · machine
+lda,2025-01-01,4,0.018840683146077033,4. translation · language · machine
+lda,2025-04-01,4,0.012074900245743623,4. translation · language · machine
+lda,2025-07-01,4,0.00780153433680696,4. translation · language · machine
+lda,2025-10-01,4,0.015060680704507027,4. translation · language · machine
+lda,2026-01-01,4,0.013679413360684166,4. translation · language · machine
+lda,2026-04-01,4,0.01204961898382474,4. translation · language · machine
+lda,2026-07-01,4,0.009163889903540834,4. translation · language · machine
+lda,2026-10-01,4,0.027442059853039533,4. translation · language · machine
+lda,2018-01-01,5,0.09664119459369136,5. language · llm · language model
+lda,2018-04-01,5,0.1267845589497388,5. language · llm · language model
+lda,2018-07-01,5,0.08788477068966376,5. language · llm · language model
+lda,2018-10-01,5,0.08882711900036556,5. language · llm · language model
+lda,2019-01-01,5,0.11200717766407739,5. language · llm · language model
+lda,2019-04-01,5,0.08977435471644749,5. language · llm · language model
+lda,2019-07-01,5,0.10024518996564517,5. language · llm · language model
+lda,2019-10-01,5,0.09339471560430387,5. language · llm · language model
+lda,2020-01-01,5,0.06745565446856275,5. language · llm · language model
+lda,2020-04-01,5,0.09009519697359236,5. language · llm · language model
+lda,2020-07-01,5,0.08630059688193792,5. language · llm · language model
+lda,2020-10-01,5,0.10861352271970572,5. language · llm · language model
+lda,2021-01-01,5,0.12350321695581634,5. language · llm · language model
+lda,2021-04-01,5,0.10351113090035235,5. language · llm · language model
+lda,2021-07-01,5,0.10870380046772543,5. language · llm · language model
+lda,2021-10-01,5,0.08523222208230852,5. language · llm · language model
+lda,2022-01-01,5,0.10257527101061352,5. language · llm · language model
+lda,2022-04-01,5,0.08959819839657163,5. language · llm · language model
+lda,2022-07-01,5,0.07286073132708695,5. language · llm · language model
+lda,2022-10-01,5,0.10933122105358693,5. language · llm · language model
+lda,2023-01-01,5,0.10225381153743306,5. language · llm · language model
+lda,2023-04-01,5,0.0994133014638536,5. language · llm · language model
+lda,2023-07-01,5,0.09431205614876256,5. language · llm · language model
+lda,2023-10-01,5,0.15977989592033845,5. language · llm · language model
+lda,2024-01-01,5,0.18771945054168862,5. language · llm · language model
+lda,2024-04-01,5,0.18215754796139524,5. language · llm · language model
+lda,2024-07-01,5,0.14596390722851085,5. language · llm · language model
+lda,2024-10-01,5,0.16798450795578262,5. language · llm · language model
+lda,2025-01-01,5,0.15775601638566142,5. language · llm · language model
+lda,2025-04-01,5,0.1642854437670196,5. language · llm · language model
+lda,2025-07-01,5,0.1824098540187887,5. language · llm · language model
+lda,2025-10-01,5,0.13903115194320764,5. language · llm · language model
+lda,2026-01-01,5,0.15223132151030225,5. language · llm · language model
+lda,2026-04-01,5,0.13883023444118447,5. language · llm · language model
+lda,2026-07-01,5,0.14015664567814143,5. language · llm · language model
+lda,2026-10-01,5,0.11566954795659326,5. language · llm · language model
+lda,2018-01-01,6,0.16645114176286918,6. system · attack · security
+lda,2018-04-01,6,0.1626910281677113,6. system · attack · security
+lda,2018-07-01,6,0.24781387225892101,6. system · attack · security
+lda,2018-10-01,6,0.17718072614995753,6. system · attack · security
+lda,2019-01-01,6,0.20292644623293868,6. system · attack · security
+lda,2019-04-01,6,0.12661264264827055,6. system · attack · security
+lda,2019-07-01,6,0.2085316365691601,6. system · attack · security
+lda,2019-10-01,6,0.21612700192427642,6. system · attack · security
+lda,2020-01-01,6,0.20311544137437162,6. system · attack · security
+lda,2020-04-01,6,0.1905106625225511,6. system · attack · security
+lda,2020-07-01,6,0.17569621991234963,6. system · attack · security
+lda,2020-10-01,6,0.20341734473270823,6. system · attack · security
+lda,2021-01-01,6,0.170046237714868,6. system · attack · security
+lda,2021-04-01,6,0.16693652576892365,6. system · attack · security
+lda,2021-07-01,6,0.18355226148892803,6. system · attack · security
+lda,2021-10-01,6,0.21146087596300076,6. system · attack · security
+lda,2022-01-01,6,0.22248963153411996,6. system · attack · security
+lda,2022-04-01,6,0.16894609952914025,6. system · attack · security
+lda,2022-07-01,6,0.17540698357422882,6. system · attack · security
+lda,2022-10-01,6,0.1714623466443911,6. system · attack · security
+lda,2023-01-01,6,0.2090724452925186,6. system · attack · security
+lda,2023-04-01,6,0.17819039154013197,6. system · attack · security
+lda,2023-07-01,6,0.19193822532105523,6. system · attack · security
+lda,2023-10-01,6,0.20397434978801726,6. system · attack · security
+lda,2024-01-01,6,0.18836348968755084,6. system · attack · security
+lda,2024-04-01,6,0.1701243088116619,6. system · attack · security
+lda,2024-07-01,6,0.23089023003342593,6. system · attack · security
+lda,2024-10-01,6,0.1954897493304834,6. system · attack · security
+lda,2025-01-01,6,0.21125858273296438,6. system · attack · security
+lda,2025-04-01,6,0.18619773637417253,6. system · attack · security
+lda,2025-07-01,6,0.13887315283841611,6. system · attack · security
+lda,2025-10-01,6,0.16163662190688777,6. system · attack · security
+lda,2026-01-01,6,0.1384199766795702,6. system · attack · security
+lda,2026-04-01,6,0.1840388143578485,6. system · attack · security
+lda,2026-07-01,6,0.1604882858826757,6. system · attack · security
+lda,2026-10-01,6,0.14407725495067822,6. system · attack · security
+lda,2018-01-01,7,0.13434532022021,7. robot · object · control
+lda,2018-04-01,7,0.17951411018331792,7. robot · object · control
+lda,2018-07-01,7,0.1265000534838605,7. robot · object · control
+lda,2018-10-01,7,0.18479892970754125,7. robot · object · control
+lda,2019-01-01,7,0.17341783470238092,7. robot · object · control
+lda,2019-04-01,7,0.15869437363509517,7. robot · object · control
+lda,2019-07-01,7,0.14549365251342117,7. robot · object · control
+lda,2019-10-01,7,0.15396673510120673,7. robot · object · control
+lda,2020-01-01,7,0.16469290464080638,7. robot · object · control
+lda,2020-04-01,7,0.15454396301244683,7. robot · object · control
+lda,2020-07-01,7,0.14945711483011706,7. robot · object · control
+lda,2020-10-01,7,0.16841606896316838,7. robot · object · control
+lda,2021-01-01,7,0.14856633429941682,7. robot · object · control
+lda,2021-04-01,7,0.17044020348376318,7. robot · object · control
+lda,2021-07-01,7,0.16393574235360833,7. robot · object · control
+lda,2021-10-01,7,0.1643643380888072,7. robot · object · control
+lda,2022-01-01,7,0.13405234352011355,7. robot · object · control
+lda,2022-04-01,7,0.15611597211948935,7. robot · object · control
+lda,2022-07-01,7,0.18194566406543614,7. robot · object · control
+lda,2022-10-01,7,0.16291697491187015,7. robot · object · control
+lda,2023-01-01,7,0.1307453150877514,7. robot · object · control
+lda,2023-04-01,7,0.1508339873455743,7. robot · object · control
+lda,2023-07-01,7,0.19574195920167725,7. robot · object · control
+lda,2023-10-01,7,0.11958660813831509,7. robot · object · control
+lda,2024-01-01,7,0.18011042917444559,7. robot · object · control
+lda,2024-04-01,7,0.1732664029473113,7. robot · object · control
+lda,2024-07-01,7,0.1113536627414402,7. robot · object · control
+lda,2024-10-01,7,0.1479472022058842,7. robot · object · control
+lda,2025-01-01,7,0.11996534152744993,7. robot · object · control
+lda,2025-04-01,7,0.1445388600059831,7. robot · object · control
+lda,2025-07-01,7,0.16947199151371986,7. robot · object · control
+lda,2025-10-01,7,0.21635099123296705,7. robot · object · control
+lda,2026-01-01,7,0.19805717323956856,7. robot · object · control
+lda,2026-04-01,7,0.175807090977713,7. robot · object · control
+lda,2026-07-01,7,0.1799457968431312,7. robot · object · control
+lda,2026-10-01,7,0.18199798146687723,7. robot · object · control
+lda,2018-01-01,8,0.17907267581958583,8. learn · network · train
+lda,2018-04-01,8,0.16690641361806294,8. learn · network · train
+lda,2018-07-01,8,0.11320087054839499,8. learn · network · train
+lda,2018-10-01,8,0.18332867925326626,8. learn · network · train
+lda,2019-01-01,8,0.12130364462029987,8. learn · network · train
+lda,2019-04-01,8,0.21160772294850483,8. learn · network · train
+lda,2019-07-01,8,0.12599291350223174,8. learn · network · train
+lda,2019-10-01,8,0.14718223231927893,8. learn · network · train
+lda,2020-01-01,8,0.13520723875324397,8. learn · network · train
+lda,2020-04-01,8,0.1115018660952408,8. learn · network · train
+lda,2020-07-01,8,0.11865305725844046,8. learn · network · train
+lda,2020-10-01,8,0.11269199386203357,8. learn · network · train
+lda,2021-01-01,8,0.1680250813834352,8. learn · network · train
+lda,2021-04-01,8,0.12553928043128781,8. learn · network · train
+lda,2021-07-01,8,0.11086552198893687,8. learn · network · train
+lda,2021-10-01,8,0.11400489751667435,8. learn · network · train
+lda,2022-01-01,8,0.144840519773903,8. learn · network · train
+lda,2022-04-01,8,0.11663512823335385,8. learn · network · train
+lda,2022-07-01,8,0.10484600811266828,8. learn · network · train
+lda,2022-10-01,8,0.1352367591598032,8. learn · network · train
+lda,2023-01-01,8,0.13588763443490134,8. learn · network · train
+lda,2023-04-01,8,0.10723211462230735,8. learn · network · train
+lda,2023-07-01,8,0.09490964509575896,8. learn · network · train
+lda,2023-10-01,8,0.10379063904775135,8. learn · network · train
+lda,2024-01-01,8,0.07626535565747522,8. learn · network · train
+lda,2024-04-01,8,0.06600796657003921,8. learn · network · train
+lda,2024-07-01,8,0.0917728887309185,8. learn · network · train
+lda,2024-10-01,8,0.08227060355356014,8. learn · network · train
+lda,2025-01-01,8,0.09508327094967539,8. learn · network · train
+lda,2025-04-01,8,0.09090453982951871,8. learn · network · train
+lda,2025-07-01,8,0.06532124355146958,8. learn · network · train
+lda,2025-10-01,8,0.07105175351681459,8. learn · network · train
+lda,2026-01-01,8,0.1116337782895579,8. learn · network · train
+lda,2026-04-01,8,0.08149521234263898,8. learn · network · train
+lda,2026-07-01,8,0.051800635319462815,8. learn · network · train
+lda,2026-10-01,8,0.07132718073899884,8. learn · network · train
+nmf,2018-01-01,1,0.16703088632983734,1. data · database · process
+nmf,2018-04-01,1,0.08736097366576706,1. data · database · process
+nmf,2018-07-01,1,0.12521258747185585,1. data · database · process
+nmf,2018-10-01,1,0.11697353627656673,1. data · database · process
+nmf,2019-01-01,1,0.13860975496778966,1. data · database · process
+nmf,2019-04-01,1,0.11841629520938171,1. data · database · process
+nmf,2019-07-01,1,0.1330722142306304,1. data · database · process
+nmf,2019-10-01,1,0.13131444379836435,1. data · database · process
+nmf,2020-01-01,1,0.11614730792025887,1. data · database · process
+nmf,2020-04-01,1,0.1427806667209417,1. data · database · process
+nmf,2020-07-01,1,0.14808650999501613,1. data · database · process
+nmf,2020-10-01,1,0.12448472626682877,1. data · database · process
+nmf,2021-01-01,1,0.08192561229651751,1. data · database · process
+nmf,2021-04-01,1,0.16136496704147354,1. data · database · process
+nmf,2021-07-01,1,0.13941777531994373,1. data · database · process
+nmf,2021-10-01,1,0.11885643905741901,1. data · database · process
+nmf,2022-01-01,1,0.10511040244828343,1. data · database · process
+nmf,2022-04-01,1,0.10971383731310337,1. data · database · process
+nmf,2022-07-01,1,0.12219154173376844,1. data · database · process
+nmf,2022-10-01,1,0.11679025329777026,1. data · database · process
+nmf,2023-01-01,1,0.16962665712590647,1. data · database · process
+nmf,2023-04-01,1,0.10831231697428603,1. data · database · process
+nmf,2023-07-01,1,0.16285729148320335,1. data · database · process
+nmf,2023-10-01,1,0.10222766569838501,1. data · database · process
+nmf,2024-01-01,1,0.1226117580183541,1. data · database · process
+nmf,2024-04-01,1,0.11224616696699782,1. data · database · process
+nmf,2024-07-01,1,0.09030472109193817,1. data · database · process
+nmf,2024-10-01,1,0.11216820310837855,1. data · database · process
+nmf,2025-01-01,1,0.13346151519458743,1. data · database · process
+nmf,2025-04-01,1,0.09884898238938934,1. data · database · process
+nmf,2025-07-01,1,0.06352095469015198,1. data · database · process
+nmf,2025-10-01,1,0.0957692546894212,1. data · database · process
+nmf,2026-01-01,1,0.08457499465107197,1. data · database · process
+nmf,2026-04-01,1,0.09519155683691592,1. data · database · process
+nmf,2026-07-01,1,0.077257105512974,1. data · database · process
+nmf,2026-10-01,1,0.09106668475489135,1. data · database · process
+nmf,2018-01-01,2,0.14936359502834437,2. robot · environment · control
+nmf,2018-04-01,2,0.19892248285235875,2. robot · environment · control
+nmf,2018-07-01,2,0.1335305749255897,2. robot · environment · control
+nmf,2018-10-01,2,0.1765006191201255,2. robot · environment · control
+nmf,2019-01-01,2,0.18311354146242953,2. robot · environment · control
+nmf,2019-04-01,2,0.1892700039974633,2. robot · environment · control
+nmf,2019-07-01,2,0.1542330670033007,2. robot · environment · control
+nmf,2019-10-01,2,0.15182889664277446,2. robot · environment · control
+nmf,2020-01-01,2,0.1619335164340151,2. robot · environment · control
+nmf,2020-04-01,2,0.1724382531377197,2. robot · environment · control
+nmf,2020-07-01,2,0.161556030674022,2. robot · environment · control
+nmf,2020-10-01,2,0.20391824223145932,2. robot · environment · control
+nmf,2021-01-01,2,0.1723344558645064,2. robot · environment · control
+nmf,2021-04-01,2,0.17727516389546472,2. robot · environment · control
+nmf,2021-07-01,2,0.16848055669021147,2. robot · environment · control
+nmf,2021-10-01,2,0.18908460914658984,2. robot · environment · control
+nmf,2022-01-01,2,0.14690142346689739,2. robot · environment · control
+nmf,2022-04-01,2,0.17143665866560764,2. robot · environment · control
+nmf,2022-07-01,2,0.21417793709522678,2. robot · environment · control
+nmf,2022-10-01,2,0.1481474711336436,2. robot · environment · control
+nmf,2023-01-01,2,0.141344974205651,2. robot · environment · control
+nmf,2023-04-01,2,0.1816051696988652,2. robot · environment · control
+nmf,2023-07-01,2,0.19998864867530217,2. robot · environment · control
+nmf,2023-10-01,2,0.08028518810377461,2. robot · environment · control
+nmf,2024-01-01,2,0.18232226700326776,2. robot · environment · control
+nmf,2024-04-01,2,0.1562651282745675,2. robot · environment · control
+nmf,2024-07-01,2,0.08619643800180515,2. robot · environment · control
+nmf,2024-10-01,2,0.13613219747292762,2. robot · environment · control
+nmf,2025-01-01,2,0.12305638894519043,2. robot · environment · control
+nmf,2025-04-01,2,0.12160058901297861,2. robot · environment · control
+nmf,2025-07-01,2,0.12228890908105475,2. robot · environment · control
+nmf,2025-10-01,2,0.18549542321140577,2. robot · environment · control
+nmf,2026-01-01,2,0.15109863151855477,2. robot · environment · control
+nmf,2026-04-01,2,0.0988110857791139,2. robot · environment · control
+nmf,2026-07-01,2,0.13814454193147815,2. robot · environment · control
+nmf,2026-10-01,2,0.12366793699251319,2. robot · environment · control
+nmf,2018-01-01,3,0.20450493591646055,3. image · learn · feature
+nmf,2018-04-01,3,0.2150941575418058,3. image · learn · feature
+nmf,2018-07-01,3,0.14612081045734024,3. image · learn · feature
+nmf,2018-10-01,3,0.16919584692768766,3. image · learn · feature
+nmf,2019-01-01,3,0.15213457888018325,3. image · learn · feature
+nmf,2019-04-01,3,0.20669880278004715,3. image · learn · feature
+nmf,2019-07-01,3,0.12654411664460197,3. image · learn · feature
+nmf,2019-10-01,3,0.15675996204560058,3. image · learn · feature
+nmf,2020-01-01,3,0.17339336429998845,3. image · learn · feature
+nmf,2020-04-01,3,0.1347121619289103,3. image · learn · feature
+nmf,2020-07-01,3,0.1413716674329874,3. image · learn · feature
+nmf,2020-10-01,3,0.15937823633496936,3. image · learn · feature
+nmf,2021-01-01,3,0.19971916237672888,3. image · learn · feature
+nmf,2021-04-01,3,0.14228490105423935,3. image · learn · feature
+nmf,2021-07-01,3,0.16254090382110112,3. image · learn · feature
+nmf,2021-10-01,3,0.2060349496112133,3. image · learn · feature
+nmf,2022-01-01,3,0.16143323953081942,3. image · learn · feature
+nmf,2022-04-01,3,0.19327271095750068,3. image · learn · feature
+nmf,2022-07-01,3,0.16501618314120436,3. image · learn · feature
+nmf,2022-10-01,3,0.1820963487414724,3. image · learn · feature
+nmf,2023-01-01,3,0.16011903529992144,3. image · learn · feature
+nmf,2023-04-01,3,0.22760959663260494,3. image · learn · feature
+nmf,2023-07-01,3,0.1414004770935837,3. image · learn · feature
+nmf,2023-10-01,3,0.18420198602235005,3. image · learn · feature
+nmf,2024-01-01,3,0.15213456373911227,3. image · learn · feature
+nmf,2024-04-01,3,0.16003005025024672,3. image · learn · feature
+nmf,2024-07-01,3,0.1549946296807632,3. image · learn · feature
+nmf,2024-10-01,3,0.19197415074613083,3. image · learn · feature
+nmf,2025-01-01,3,0.11418805333888542,3. image · learn · feature
+nmf,2025-04-01,3,0.1574309847472307,3. image · learn · feature
+nmf,2025-07-01,3,0.18745325383399764,3. image · learn · feature
+nmf,2025-10-01,3,0.17524716255898087,3. image · learn · feature
+nmf,2026-01-01,3,0.21192684198516096,3. image · learn · feature
+nmf,2026-04-01,3,0.1611376172076109,3. image · learn · feature
+nmf,2026-07-01,3,0.13637215219466978,3. image · learn · feature
+nmf,2026-10-01,3,0.13669829945156514,3. image · learn · feature
+nmf,2018-01-01,4,0.11368463162906407,4. attack · security · privacy
+nmf,2018-04-01,4,0.1076707370930697,4. attack · security · privacy
+nmf,2018-07-01,4,0.23007229690322015,4. attack · security · privacy
+nmf,2018-10-01,4,0.1445629247455985,4. attack · security · privacy
+nmf,2019-01-01,4,0.1215854679718166,4. attack · security · privacy
+nmf,2019-04-01,4,0.08620235694125988,4. attack · security · privacy
+nmf,2019-07-01,4,0.13834243280760655,4. attack · security · privacy
+nmf,2019-10-01,4,0.15944144252162995,4. attack · security · privacy
+nmf,2020-01-01,4,0.1666121233878756,4. attack · security · privacy
+nmf,2020-04-01,4,0.1272438753633538,4. attack · security · privacy
+nmf,2020-07-01,4,0.157714474958147,4. attack · security · privacy
+nmf,2020-10-01,4,0.1670740003833371,4. attack · security · privacy
+nmf,2021-01-01,4,0.14323504111739407,4. attack · security · privacy
+nmf,2021-04-01,4,0.11120776804308155,4. attack · security · privacy
+nmf,2021-07-01,4,0.12238329361384534,4. attack · security · privacy
+nmf,2021-10-01,4,0.1636531330836853,4. attack · security · privacy
+nmf,2022-01-01,4,0.19422867096651036,4. attack · security · privacy
+nmf,2022-04-01,4,0.15045893962939477,4. attack · security · privacy
+nmf,2022-07-01,4,0.12370424634928807,4. attack · security · privacy
+nmf,2022-10-01,4,0.13935166598218793,4. attack · security · privacy
+nmf,2023-01-01,4,0.1421646706559738,4. attack · security · privacy
+nmf,2023-04-01,4,0.12510177317515792,4. attack · security · privacy
+nmf,2023-07-01,4,0.13554550975622243,4. attack · security · privacy
+nmf,2023-10-01,4,0.138213273004385,4. attack · security · privacy
+nmf,2024-01-01,4,0.13067232313249932,4. attack · security · privacy
+nmf,2024-04-01,4,0.08036571116528189,4. attack · security · privacy
+nmf,2024-07-01,4,0.13882463583147653,4. attack · security · privacy
+nmf,2024-10-01,4,0.11942267273557294,4. attack · security · privacy
+nmf,2025-01-01,4,0.12905668237567564,4. attack · security · privacy
+nmf,2025-04-01,4,0.11976629986164984,4. attack · security · privacy
+nmf,2025-07-01,4,0.08415685800942883,4. attack · security · privacy
+nmf,2025-10-01,4,0.10256437309172997,4. attack · security · privacy
+nmf,2026-01-01,4,0.06329886359959672,4. attack · security · privacy
+nmf,2026-04-01,4,0.0874437372914463,4. attack · security · privacy
+nmf,2026-07-01,4,0.0621068123836843,4. attack · security · privacy
+nmf,2026-10-01,4,0.08297498382746785,4. attack · security · privacy
+nmf,2018-01-01,5,0.04299626156688844,5. llm · language model · large language
+nmf,2018-04-01,5,0.03765265960662021,5. llm · language model · large language
+nmf,2018-07-01,5,0.023537797414658102,5. llm · language model · large language
+nmf,2018-10-01,5,0.02175754511833885,5. llm · language model · large language
+nmf,2019-01-01,5,0.0174376518001228,5. llm · language model · large language
+nmf,2019-04-01,5,0.02161878076331118,5. llm · language model · large language
+nmf,2019-07-01,5,0.057118460991069576,5. llm · language model · large language
+nmf,2019-10-01,5,0.03995340439382762,5. llm · language model · large language
+nmf,2020-01-01,5,0.025667123822965533,5. llm · language model · large language
+nmf,2020-04-01,5,0.03925877769957444,5. llm · language model · large language
+nmf,2020-07-01,5,0.03746852849942783,5. llm · language model · large language
+nmf,2020-10-01,5,0.04007162306222863,5. llm · language model · large language
+nmf,2021-01-01,5,0.03152832105364716,5. llm · language model · large language
+nmf,2021-04-01,5,0.03561084256230693,5. llm · language model · large language
+nmf,2021-07-01,5,0.041071672744427835,5. llm · language model · large language
+nmf,2021-10-01,5,0.049824103573222055,5. llm · language model · large language
+nmf,2022-01-01,5,0.05656695200848095,5. llm · language model · large language
+nmf,2022-04-01,5,0.02169479916270887,5. llm · language model · large language
+nmf,2022-07-01,5,0.05108997334427193,5. llm · language model · large language
+nmf,2022-10-01,5,0.04410103882840753,5. llm · language model · large language
+nmf,2023-01-01,5,0.0638068942863112,5. llm · language model · large language
+nmf,2023-04-01,5,0.07204947767998836,5. llm · language model · large language
+nmf,2023-07-01,5,0.07402085697478192,5. llm · language model · large language
+nmf,2023-10-01,5,0.1934085988977372,5. llm · language model · large language
+nmf,2024-01-01,5,0.18694619913869776,5. llm · language model · large language
+nmf,2024-04-01,5,0.23548960754221773,5. llm · language model · large language
+nmf,2024-07-01,5,0.21497035647437898,5. llm · language model · large language
+nmf,2024-10-01,5,0.20022545972173844,5. llm · language model · large language
+nmf,2025-01-01,5,0.22317805372982052,5. llm · language model · large language
+nmf,2025-04-01,5,0.23595803543849989,5. llm · language model · large language
+nmf,2025-07-01,5,0.25348125762128476,5. llm · language model · large language
+nmf,2025-10-01,5,0.25674511868114874,5. llm · language model · large language
+nmf,2026-01-01,5,0.19411272331239182,5. llm · language model · large language
+nmf,2026-04-01,5,0.2582761214670037,5. llm · language model · large language
+nmf,2026-07-01,5,0.2830399419690857,5. llm · language model · large language
+nmf,2026-10-01,5,0.21387996169015228,5. llm · language model · large language
+nmf,2018-01-01,6,0.13381561230375114,6. language · text · word
+nmf,2018-04-01,6,0.18621281407066714,6. language · text · word
+nmf,2018-07-01,6,0.1747488100847214,6. language · text · word
+nmf,2018-10-01,6,0.168027949622164,6. language · text · word
+nmf,2019-01-01,6,0.18750785335871475,6. language · text · word
+nmf,2019-04-01,6,0.15844120688472912,6. language · text · word
+nmf,2019-07-01,6,0.20649460832263164,6. language · text · word
+nmf,2019-10-01,6,0.15843273761129478,6. language · text · word
+nmf,2020-01-01,6,0.13035743244775086,6. language · text · word
+nmf,2020-04-01,6,0.1567018765096645,6. language · text · word
+nmf,2020-07-01,6,0.18730706956256007,6. language · text · word
+nmf,2020-10-01,6,0.15593247367240867,6. language · text · word
+nmf,2021-01-01,6,0.18574537981693826,6. language · text · word
+nmf,2021-04-01,6,0.18016277929161545,6. language · text · word
+nmf,2021-07-01,6,0.16351029774654943,6. language · text · word
+nmf,2021-10-01,6,0.08589091738035305,6. language · text · word
+nmf,2022-01-01,6,0.15149091794739716,6. language · text · word
+nmf,2022-04-01,6,0.16203489715368022,6. language · text · word
+nmf,2022-07-01,6,0.13318837444891773,6. language · text · word
+nmf,2022-10-01,6,0.14400424647658933,6. language · text · word
+nmf,2023-01-01,6,0.1332437759654752,6. language · text · word
+nmf,2023-04-01,6,0.1076974774987269,6. language · text · word
+nmf,2023-07-01,6,0.06796339817977329,6. language · text · word
+nmf,2023-10-01,6,0.09094247071124707,6. language · text · word
+nmf,2024-01-01,6,0.11312327264770258,6. language · text · word
+nmf,2024-04-01,6,0.09030830849472274,6. language · text · word
+nmf,2024-07-01,6,0.08171698972411778,6. language · text · word
+nmf,2024-10-01,6,0.06618738422435638,6. language · text · word
+nmf,2025-01-01,6,0.07406388959587012,6. language · text · word
+nmf,2025-04-01,6,0.052284766286993925,6. language · text · word
+nmf,2025-07-01,6,0.06116895701932007,6. language · text · word
+nmf,2025-10-01,6,0.0331400050774017,6. language · text · word
+nmf,2026-01-01,6,0.08309972514304137,6. language · text · word
+nmf,2026-04-01,6,0.03844146708277739,6. language · text · word
+nmf,2026-07-01,6,0.03620199081796595,6. language · text · word
+nmf,2026-10-01,6,0.06747155244155141,6. language · text · word
+nmf,2018-01-01,7,0.06882554115648906,7. query · algorithm · efficient
+nmf,2018-04-01,7,0.08433167466688447,7. query · algorithm · efficient
+nmf,2018-07-01,7,0.07082892044816519,7. query · algorithm · efficient
+nmf,2018-10-01,7,0.08126110497152314,7. query · algorithm · efficient
+nmf,2019-01-01,7,0.11122634622881149,7. query · algorithm · efficient
+nmf,2019-04-01,7,0.13192845077430057,7. query · algorithm · efficient
+nmf,2019-07-01,7,0.07923262671504112,7. query · algorithm · efficient
+nmf,2019-10-01,7,0.067375741813372,7. query · algorithm · efficient
+nmf,2020-01-01,7,0.09608718625028523,7. query · algorithm · efficient
+nmf,2020-04-01,7,0.10386454066465602,7. query · algorithm · efficient
+nmf,2020-07-01,7,0.07699337670848323,7. query · algorithm · efficient
+nmf,2020-10-01,7,0.060161650316020804,7. query · algorithm · efficient
+nmf,2021-01-01,7,0.08921325569630316,7. query · algorithm · efficient
+nmf,2021-04-01,7,0.11657487628044975,7. query · algorithm · efficient
+nmf,2021-07-01,7,0.0897510467889596,7. query · algorithm · efficient
+nmf,2021-10-01,7,0.07600468858449089,7. query · algorithm · efficient
+nmf,2022-01-01,7,0.08277492061975603,7. query · algorithm · efficient
+nmf,2022-04-01,7,0.08821757712841521,7. query · algorithm · efficient
+nmf,2022-07-01,7,0.13153921675381544,7. query · algorithm · efficient
+nmf,2022-10-01,7,0.135217986830703,7. query · algorithm · efficient
+nmf,2023-01-01,7,0.10815283710970094,7. query · algorithm · efficient
+nmf,2023-04-01,7,0.10109683170452276,7. query · algorithm · efficient
+nmf,2023-07-01,7,0.13933245177761777,7. query · algorithm · efficient
+nmf,2023-10-01,7,0.09089885880360718,7. query · algorithm · efficient
+nmf,2024-01-01,7,0.05801138842027541,7. query · algorithm · efficient
+nmf,2024-04-01,7,0.12319394612311549,7. query · algorithm · efficient
+nmf,2024-07-01,7,0.07993013172820927,7. query · algorithm · efficient
+nmf,2024-10-01,7,0.10099251880172404,7. query · algorithm · efficient
+nmf,2025-01-01,7,0.15333109615768728,7. query · algorithm · efficient
+nmf,2025-04-01,7,0.16098389078685021,7. query · algorithm · efficient
+nmf,2025-07-01,7,0.15887955584591076,7. query · algorithm · efficient
+nmf,2025-10-01,7,0.10973756982204899,7. query · algorithm · efficient
+nmf,2026-01-01,7,0.14507083670483492,7. query · algorithm · efficient
+nmf,2026-04-01,7,0.2076288347031962,7. query · algorithm · efficient
+nmf,2026-07-01,7,0.18674295245099723,7. query · algorithm · efficient
+nmf,2026-10-01,7,0.19665590578298045,7. query · algorithm · efficient
+nmf,2018-01-01,8,0.11977853606916498,8. graph · query · relation
+nmf,2018-04-01,8,0.08275450050282683,8. graph · query · relation
+nmf,2018-07-01,8,0.09594820229444939,8. graph · query · relation
+nmf,2018-10-01,8,0.12172047321799563,8. graph · query · relation
+nmf,2019-01-01,8,0.0883848053301319,8. graph · query · relation
+nmf,2019-04-01,8,0.08742410264950713,8. graph · query · relation
+nmf,2019-07-01,8,0.10496247328511807,8. graph · query · relation
+nmf,2019-10-01,8,0.1348933711731362,8. graph · query · relation
+nmf,2020-01-01,8,0.12980194543686027,8. graph · query · relation
+nmf,2020-04-01,8,0.1229998479751796,8. graph · query · relation
+nmf,2020-07-01,8,0.08950234216935633,8. graph · query · relation
+nmf,2020-10-01,8,0.08897904773274737,8. graph · query · relation
+nmf,2021-01-01,8,0.09629877177796456,8. graph · query · relation
+nmf,2021-04-01,8,0.07551870183136869,8. graph · query · relation
+nmf,2021-07-01,8,0.1128444532749614,8. graph · query · relation
+nmf,2021-10-01,8,0.1106511595630267,8. graph · query · relation
+nmf,2022-01-01,8,0.10149347301185527,8. graph · query · relation
+nmf,2022-04-01,8,0.10317057998958924,8. graph · query · relation
+nmf,2022-07-01,8,0.059092527133507274,8. graph · query · relation
+nmf,2022-10-01,8,0.09029098870922592,8. graph · query · relation
+nmf,2023-01-01,8,0.08154115535105988,8. graph · query · relation
+nmf,2023-04-01,8,0.07652735663584789,8. graph · query · relation
+nmf,2023-07-01,8,0.07889136605951542,8. graph · query · relation
+nmf,2023-10-01,8,0.11982195875851373,8. graph · query · relation
+nmf,2024-01-01,8,0.05417822790009082,8. graph · query · relation
+nmf,2024-04-01,8,0.042101081182850233,8. graph · query · relation
+nmf,2024-07-01,8,0.1530620974673109,8. graph · query · relation
+nmf,2024-10-01,8,0.07289741318917112,8. graph · query · relation
+nmf,2025-01-01,8,0.04966432066228311,8. graph · query · relation
+nmf,2025-04-01,8,0.053126451476407356,8. graph · query · relation
+nmf,2025-07-01,8,0.06905025389885128,8. graph · query · relation
+nmf,2025-10-01,8,0.041301092867862765,8. graph · query · relation
+nmf,2026-01-01,8,0.06681738308534747,8. graph · query · relation
+nmf,2026-04-01,8,0.05306957963193569,8. graph · query · relation
+nmf,2026-07-01,8,0.08013450273914485,8. graph · query · relation
+nmf,2026-10-01,8,0.08758467505887832,8. graph · query · relation
+lsa,2018-01-01,1,0.5075211876549335,1. data · learn · system
+lsa,2018-04-01,1,0.5346609590110128,1. data · learn · system
+lsa,2018-07-01,1,0.515358474684414,1. data · learn · system
+lsa,2018-10-01,1,0.4977680584167742,1. data · learn · system
+lsa,2019-01-01,1,0.5279451223035776,1. data · learn · system
+lsa,2019-04-01,1,0.5207124488092932,1. data · learn · system
+lsa,2019-07-01,1,0.5116504172138762,1. data · learn · system
+lsa,2019-10-01,1,0.504990700152807,1. data · learn · system
+lsa,2020-01-01,1,0.4941324619778345,1. data · learn · system
+lsa,2020-04-01,1,0.5286173546981554,1. data · learn · system
+lsa,2020-07-01,1,0.4953143333246192,1. data · learn · system
+lsa,2020-10-01,1,0.5030100421182767,1. data · learn · system
+lsa,2021-01-01,1,0.5327601664703348,1. data · learn · system
+lsa,2021-04-01,1,0.5087434350568534,1. data · learn · system
+lsa,2021-07-01,1,0.48890528116387,1. data · learn · system
+lsa,2021-10-01,1,0.5036267568254361,1. data · learn · system
+lsa,2022-01-01,1,0.5032684462693485,1. data · learn · system
+lsa,2022-04-01,1,0.529561315194863,1. data · learn · system
+lsa,2022-07-01,1,0.5053489608380931,1. data · learn · system
+lsa,2022-10-01,1,0.5006046697735116,1. data · learn · system
+lsa,2023-01-01,1,0.5027083000399063,1. data · learn · system
+lsa,2023-04-01,1,0.49607557452959933,1. data · learn · system
+lsa,2023-07-01,1,0.4825097184941516,1. data · learn · system
+lsa,2023-10-01,1,0.5115246427487082,1. data · learn · system
+lsa,2024-01-01,1,0.4752122989573196,1. data · learn · system
+lsa,2024-04-01,1,0.4819324762819955,1. data · learn · system
+lsa,2024-07-01,1,0.49242283951073723,1. data · learn · system
+lsa,2024-10-01,1,0.4655461789004339,1. data · learn · system
+lsa,2025-01-01,1,0.47263564809693837,1. data · learn · system
+lsa,2025-04-01,1,0.4718442193508373,1. data · learn · system
+lsa,2025-07-01,1,0.5065763539602112,1. data · learn · system
+lsa,2025-10-01,1,0.4725228383633681,1. data · learn · system
+lsa,2026-01-01,1,0.5135612009312535,1. data · learn · system
+lsa,2026-04-01,1,0.4919006592717877,1. data · learn · system
+lsa,2026-07-01,1,0.4851347677002246,1. data · learn · system
+lsa,2026-10-01,1,0.5126190691140593,1. data · learn · system
+lsa,2018-01-01,2,0.09292091895842436,2. robot · control · environment
+lsa,2018-04-01,2,0.10577597629888458,2. robot · control · environment
+lsa,2018-07-01,2,0.0728015039355648,2. robot · control · environment
+lsa,2018-10-01,2,0.10356499577294717,2. robot · control · environment
+lsa,2019-01-01,2,0.10252791323873389,2. robot · control · environment
+lsa,2019-04-01,2,0.0990713844831622,2. robot · control · environment
+lsa,2019-07-01,2,0.08270220097854782,2. robot · control · environment
+lsa,2019-10-01,2,0.08542655091441041,2. robot · control · environment
+lsa,2020-01-01,2,0.09469460529385519,2. robot · control · environment
+lsa,2020-04-01,2,0.08202681291931163,2. robot · control · environment
+lsa,2020-07-01,2,0.08759744658545672,2. robot · control · environment
+lsa,2020-10-01,2,0.10080967868578891,2. robot · control · environment
+lsa,2021-01-01,2,0.09161452600897649,2. robot · control · environment
+lsa,2021-04-01,2,0.09154419302483216,2. robot · control · environment
+lsa,2021-07-01,2,0.08806958565110223,2. robot · control · environment
+lsa,2021-10-01,2,0.08826834950943031,2. robot · control · environment
+lsa,2022-01-01,2,0.07406800889721588,2. robot · control · environment
+lsa,2022-04-01,2,0.08212743004990615,2. robot · control · environment
+lsa,2022-07-01,2,0.10725802225711725,2. robot · control · environment
+lsa,2022-10-01,2,0.08336288841947667,2. robot · control · environment
+lsa,2023-01-01,2,0.07820388026768467,2. robot · control · environment
+lsa,2023-04-01,2,0.08215731942244457,2. robot · control · environment
+lsa,2023-07-01,2,0.10062364179675135,2. robot · control · environment
+lsa,2023-10-01,2,0.051402164370994596,2. robot · control · environment
+lsa,2024-01-01,2,0.08942175950734804,2. robot · control · environment
+lsa,2024-04-01,2,0.07445964187615936,2. robot · control · environment
+lsa,2024-07-01,2,0.04644796383375207,2. robot · control · environment
+lsa,2024-10-01,2,0.07757597936164816,2. robot · control · environment
+lsa,2025-01-01,2,0.052677173399398716,2. robot · control · environment
+lsa,2025-04-01,2,0.06481156303799111,2. robot · control · environment
+lsa,2025-07-01,2,0.061159837094732654,2. robot · control · environment
+lsa,2025-10-01,2,0.09010656850000774,2. robot · control · environment
+lsa,2026-01-01,2,0.08200319514961103,2. robot · control · environment
+lsa,2026-04-01,2,0.050972721852936956,2. robot · control · environment
+lsa,2026-07-01,2,0.06564049860267246,2. robot · control · environment
+lsa,2026-10-01,2,0.07478430745523024,2. robot · control · environment
+lsa,2018-01-01,3,0.0967134819398842,3. query · database · data
+lsa,2018-04-01,3,0.07306969076875292,3. query · database · data
+lsa,2018-07-01,3,0.09416555686471287,3. query · database · data
+lsa,2018-10-01,3,0.08597983957114101,3. query · database · data
+lsa,2019-01-01,3,0.10117921731377137,3. query · database · data
+lsa,2019-04-01,3,0.0689485249133755,3. query · database · data
+lsa,2019-07-01,3,0.09580083201258702,3. query · database · data
+lsa,2019-10-01,3,0.10536626070169806,3. query · database · data
+lsa,2020-01-01,3,0.10444292286376583,3. query · database · data
+lsa,2020-04-01,3,0.1060585686928884,3. query · database · data
+lsa,2020-07-01,3,0.09546103990963196,3. query · database · data
+lsa,2020-10-01,3,0.07813038739631911,3. query · database · data
+lsa,2021-01-01,3,0.07917010579949606,3. query · database · data
+lsa,2021-04-01,3,0.10008850201530892,3. query · database · data
+lsa,2021-07-01,3,0.11260421856086736,3. query · database · data
+lsa,2021-10-01,3,0.07669449850131477,3. query · database · data
+lsa,2022-01-01,3,0.09234670146660318,3. query · database · data
+lsa,2022-04-01,3,0.10827411305411341,3. query · database · data
+lsa,2022-07-01,3,0.10545902041329798,3. query · database · data
+lsa,2022-10-01,3,0.09844698512328108,3. query · database · data
+lsa,2023-01-01,3,0.08946715076738518,3. query · database · data
+lsa,2023-04-01,3,0.07473896551081878,3. query · database · data
+lsa,2023-07-01,3,0.09781718208493781,3. query · database · data
+lsa,2023-10-01,3,0.08771794706495868,3. query · database · data
+lsa,2024-01-01,3,0.08513967228659124,3. query · database · data
+lsa,2024-04-01,3,0.08226373266131244,3. query · database · data
+lsa,2024-07-01,3,0.08824618028286915,3. query · database · data
+lsa,2024-10-01,3,0.07809420991596536,3. query · database · data
+lsa,2025-01-01,3,0.08448396786067693,3. query · database · data
+lsa,2025-04-01,3,0.08014787332610548,3. query · database · data
+lsa,2025-07-01,3,0.07424265633431008,3. query · database · data
+lsa,2025-10-01,3,0.07961908073470951,3. query · database · data
+lsa,2026-01-01,3,0.0740360221864075,3. query · database · data
+lsa,2026-04-01,3,0.08547736837472135,3. query · database · data
+lsa,2026-07-01,3,0.09457374877435583,3. query · database · data
+lsa,2026-10-01,3,0.08372234778398813,3. query · database · data
+lsa,2018-01-01,4,0.10091838014411424,4. attack · network · security
+lsa,2018-04-01,4,0.09300504053606169,4. attack · network · security
+lsa,2018-07-01,4,0.10864200840442098,4. attack · network · security
+lsa,2018-10-01,4,0.1201634899037153,4. attack · network · security
+lsa,2019-01-01,4,0.07761265173035714,4. attack · network · security
+lsa,2019-04-01,4,0.11117614390620541,4. attack · network · security
+lsa,2019-07-01,4,0.08469713318356471,4. attack · network · security
+lsa,2019-10-01,4,0.08201028655007059,4. attack · network · security
+lsa,2020-01-01,4,0.10546987164182652,4. attack · network · security
+lsa,2020-04-01,4,0.06677652803139118,4. attack · network · security
+lsa,2020-07-01,4,0.08947333566155788,4. attack · network · security
+lsa,2020-10-01,4,0.08542995601795782,4. attack · network · security
+lsa,2021-01-01,4,0.08866131425258345,4. attack · network · security
+lsa,2021-04-01,4,0.06600131292805526,4. attack · network · security
+lsa,2021-07-01,4,0.07632741743058293,4. attack · network · security
+lsa,2021-10-01,4,0.09370426812204447,4. attack · network · security
+lsa,2022-01-01,4,0.09723206082855135,4. attack · network · security
+lsa,2022-04-01,4,0.07769388841840595,4. attack · network · security
+lsa,2022-07-01,4,0.06476132560013265,4. attack · network · security
+lsa,2022-10-01,4,0.08468633776791941,4. attack · network · security
+lsa,2023-01-01,4,0.0777708046332267,4. attack · network · security
+lsa,2023-04-01,4,0.0745935318186813,4. attack · network · security
+lsa,2023-07-01,4,0.060823865417481526,4. attack · network · security
+lsa,2023-10-01,4,0.06648739793919738,4. attack · network · security
+lsa,2024-01-01,4,0.05480572661518867,4. attack · network · security
+lsa,2024-04-01,4,0.03837985299063738,4. attack · network · security
+lsa,2024-07-01,4,0.07387683365709866,4. attack · network · security
+lsa,2024-10-01,4,0.043673060658905125,4. attack · network · security
+lsa,2025-01-01,4,0.06158006698808494,4. attack · network · security
+lsa,2025-04-01,4,0.05201252277659849,4. attack · network · security
+lsa,2025-07-01,4,0.03145825188474006,4. attack · network · security
+lsa,2025-10-01,4,0.04661479078634605,4. attack · network · security
+lsa,2026-01-01,4,0.04430103557922693,4. attack · network · security
+lsa,2026-04-01,4,0.043724919070291995,4. attack · network · security
+lsa,2026-07-01,4,0.02051013957582725,4. attack · network · security
+lsa,2026-10-01,4,0.03621008189921453,4. attack · network · security
+lsa,2018-01-01,5,0.05459713360545538,5. attack · security · llm
+lsa,2018-04-01,5,0.0530015787567527,5. attack · security · llm
+lsa,2018-07-01,5,0.07679751246134044,5. attack · security · llm
+lsa,2018-10-01,5,0.06504757852969204,5. attack · security · llm
+lsa,2019-01-01,5,0.05363373752701534,5. attack · security · llm
+lsa,2019-04-01,5,0.04642607599630813,5. attack · security · llm
+lsa,2019-07-01,5,0.07055820821509444,5. attack · security · llm
+lsa,2019-10-01,5,0.058530638339817614,5. attack · security · llm
+lsa,2020-01-01,5,0.05237362166300908,5. attack · security · llm
+lsa,2020-04-01,5,0.04255574786754311,5. attack · security · llm
+lsa,2020-07-01,5,0.0690426245494547,5. attack · security · llm
+lsa,2020-10-01,5,0.05568011463882549,5. attack · security · llm
+lsa,2021-01-01,5,0.046021968497430156,5. attack · security · llm
+lsa,2021-04-01,5,0.05097037232027517,5. attack · security · llm
+lsa,2021-07-01,5,0.07501216956736668,5. attack · security · llm
+lsa,2021-10-01,5,0.051283315761205234,5. attack · security · llm
+lsa,2022-01-01,5,0.07393395559493321,5. attack · security · llm
+lsa,2022-04-01,5,0.044024420704403426,5. attack · security · llm
+lsa,2022-07-01,5,0.06047329534157357,5. attack · security · llm
+lsa,2022-10-01,5,0.0649689307566925,5. attack · security · llm
+lsa,2023-01-01,5,0.07252312126826078,5. attack · security · llm
+lsa,2023-04-01,5,0.061184434850616025,5. attack · security · llm
+lsa,2023-07-01,5,0.05109243101558556,5. attack · security · llm
+lsa,2023-10-01,5,0.09550899900212052,5. attack · security · llm
+lsa,2024-01-01,5,0.09548143653993178,5. attack · security · llm
+lsa,2024-04-01,5,0.09009959899886397,5. attack · security · llm
+lsa,2024-07-01,5,0.10388660724474416,5. attack · security · llm
+lsa,2024-10-01,5,0.08367587406363891,5. attack · security · llm
+lsa,2025-01-01,5,0.10778684270083286,5. attack · security · llm
+lsa,2025-04-01,5,0.08995851651397545,5. attack · security · llm
+lsa,2025-07-01,5,0.07505227296009812,5. attack · security · llm
+lsa,2025-10-01,5,0.08462375892186651,5. attack · security · llm
+lsa,2026-01-01,5,0.07800941700796457,5. attack · security · llm
+lsa,2026-04-01,5,0.08961614930770301,5. attack · security · llm
+lsa,2026-07-01,5,0.08996834379505168,5. attack · security · llm
+lsa,2026-10-01,5,0.074188336746987,5. attack · security · llm
+lsa,2018-01-01,6,0.01830398220377199,6. llm · image · attack
+lsa,2018-04-01,6,0.02735237791848308,6. llm · image · attack
+lsa,2018-07-01,6,0.016121031924994735,6. llm · image · attack
+lsa,2018-10-01,6,0.021261887582919217,6. llm · image · attack
+lsa,2019-01-01,6,0.02080597481305754,6. llm · image · attack
+lsa,2019-04-01,6,0.02276578661031448,6. llm · image · attack
+lsa,2019-07-01,6,0.026205151141448807,6. llm · image · attack
+lsa,2019-10-01,6,0.033996348812558405,6. llm · image · attack
+lsa,2020-01-01,6,0.02792170006407329,6. llm · image · attack
+lsa,2020-04-01,6,0.02367331721568343,6. llm · image · attack
+lsa,2020-07-01,6,0.02408058187159007,6. llm · image · attack
+lsa,2020-10-01,6,0.034171557737172044,6. llm · image · attack
+lsa,2021-01-01,6,0.027456929826189243,6. llm · image · attack
+lsa,2021-04-01,6,0.027726801702585607,6. llm · image · attack
+lsa,2021-07-01,6,0.028870206153018323,6. llm · image · attack
+lsa,2021-10-01,6,0.033414549850250254,6. llm · image · attack
+lsa,2022-01-01,6,0.03032262391061292,6. llm · image · attack
+lsa,2022-04-01,6,0.03550779234505553,6. llm · image · attack
+lsa,2022-07-01,6,0.02732054884576933,6. llm · image · attack
+lsa,2022-10-01,6,0.03190019332069557,6. llm · image · attack
+lsa,2023-01-01,6,0.03497072887957613,6. llm · image · attack
+lsa,2023-04-01,6,0.054020851396795855,6. llm · image · attack
+lsa,2023-07-01,6,0.05710101005727247,6. llm · image · attack
+lsa,2023-10-01,6,0.08133148196266048,6. llm · image · attack
+lsa,2024-01-01,6,0.07712624826346946,6. llm · image · attack
+lsa,2024-04-01,6,0.09502185668345739,6. llm · image · attack
+lsa,2024-07-01,6,0.08862324813780632,6. llm · image · attack
+lsa,2024-10-01,6,0.11081913581177844,6. llm · image · attack
+lsa,2025-01-01,6,0.10634672710911183,6. llm · image · attack
+lsa,2025-04-01,6,0.11757624513613318,6. llm · image · attack
+lsa,2025-07-01,6,0.13329218716260152,6. llm · image · attack
+lsa,2025-10-01,6,0.12269023996770029,6. llm · image · attack
+lsa,2026-01-01,6,0.11686076218356678,6. llm · image · attack
+lsa,2026-04-01,6,0.1373025155160007,6. llm · image · attack
+lsa,2026-07-01,6,0.13702684685402236,6. llm · image · attack
+lsa,2026-10-01,6,0.12674870194106475,6. llm · image · attack
+lsa,2018-01-01,7,0.08829918297601641,7. object · information · data
+lsa,2018-04-01,7,0.064269278267849,7. object · information · data
+lsa,2018-07-01,7,0.0700926855164277,7. object · information · data
+lsa,2018-10-01,7,0.05699537436160123,7. object · information · data
+lsa,2019-01-01,7,0.07674860065658448,7. object · information · data
+lsa,2019-04-01,7,0.06964208788977953,7. object · information · data
+lsa,2019-07-01,7,0.09173213546619233,7. object · information · data
+lsa,2019-10-01,7,0.0741162452832411,7. object · information · data
+lsa,2020-01-01,7,0.0770290918695104,7. object · information · data
+lsa,2020-04-01,7,0.08189281489057154,7. object · information · data
+lsa,2020-07-01,7,0.09683403344321338,7. object · information · data
+lsa,2020-10-01,7,0.09735226243613858,7. object · information · data
+lsa,2021-01-01,7,0.06265903226227414,7. object · information · data
+lsa,2021-04-01,7,0.09427661310758845,7. object · information · data
+lsa,2021-07-01,7,0.08854106461586586,7. object · information · data
+lsa,2021-10-01,7,0.0876699760021547,7. object · information · data
+lsa,2022-01-01,7,0.06864446506655918,7. object · information · data
+lsa,2022-04-01,7,0.06994007038454081,7. object · information · data
+lsa,2022-07-01,7,0.05910964281231529,7. object · information · data
+lsa,2022-10-01,7,0.06233888166130365,7. object · information · data
+lsa,2023-01-01,7,0.08273213588084269,7. object · information · data
+lsa,2023-04-01,7,0.08251591151701244,7. object · information · data
+lsa,2023-07-01,7,0.08731935853304769,7. object · information · data
+lsa,2023-10-01,7,0.053314392958847295,7. object · information · data
+lsa,2024-01-01,7,0.059789349833760164,7. object · information · data
+lsa,2024-04-01,7,0.07146823545631519,7. object · information · data
+lsa,2024-07-01,7,0.06786852595805976,7. object · information · data
+lsa,2024-10-01,7,0.07150025410632517,7. object · information · data
+lsa,2025-01-01,7,0.05868715366942572,7. object · information · data
+lsa,2025-04-01,7,0.07398781374272714,7. object · information · data
+lsa,2025-07-01,7,0.060706970167207455,7. object · information · data
+lsa,2025-10-01,7,0.048061819637512146,7. object · information · data
+lsa,2026-01-01,7,0.04122154366595713,7. object · information · data
+lsa,2026-04-01,7,0.03920183096874906,7. object · information · data
+lsa,2026-07-01,7,0.04723764603674083,7. object · information · data
+lsa,2026-10-01,7,0.03656594026254864,7. object · information · data
+lsa,2018-01-01,8,0.04072573251740003,8. privacy · learn · data
+lsa,2018-04-01,8,0.048865098442203034,8. privacy · learn · data
+lsa,2018-07-01,8,0.04602122620812444,8. privacy · learn · data
+lsa,2018-10-01,8,0.04921877586120975,8. privacy · learn · data
+lsa,2019-01-01,8,0.039546782416902605,8. privacy · learn · data
+lsa,2019-04-01,8,0.06125754739156146,8. privacy · learn · data
+lsa,2019-07-01,8,0.03665392178868882,8. privacy · learn · data
+lsa,2019-10-01,8,0.055562969245396804,8. privacy · learn · data
+lsa,2020-01-01,8,0.04393572462612516,8. privacy · learn · data
+lsa,2020-04-01,8,0.06839885568445533,8. privacy · learn · data
+lsa,2020-07-01,8,0.04219660465447603,8. privacy · learn · data
+lsa,2020-10-01,8,0.045416000969521364,8. privacy · learn · data
+lsa,2021-01-01,8,0.07165595688271566,8. privacy · learn · data
+lsa,2021-04-01,8,0.060648769844501224,8. privacy · learn · data
+lsa,2021-07-01,8,0.04167005685732641,8. privacy · learn · data
+lsa,2021-10-01,8,0.06533828542816411,8. privacy · learn · data
+lsa,2022-01-01,8,0.060183737966175745,8. privacy · learn · data
+lsa,2022-04-01,8,0.05287096984871154,8. privacy · learn · data
+lsa,2022-07-01,8,0.07026918389170084,8. privacy · learn · data
+lsa,2022-10-01,8,0.0736911131771195,8. privacy · learn · data
+lsa,2023-01-01,8,0.061623878263117424,8. privacy · learn · data
+lsa,2023-04-01,8,0.07471341095403167,8. privacy · learn · data
+lsa,2023-07-01,8,0.06271279260077195,8. privacy · learn · data
+lsa,2023-10-01,8,0.05271297395251297,8. privacy · learn · data
+lsa,2024-01-01,8,0.06302350799639106,8. privacy · learn · data
+lsa,2024-04-01,8,0.06637460505125857,8. privacy · learn · data
+lsa,2024-07-01,8,0.038627801374932616,8. privacy · learn · data
+lsa,2024-10-01,8,0.06911530718130485,8. privacy · learn · data
+lsa,2025-01-01,8,0.05580242017553061,8. privacy · learn · data
+lsa,2025-04-01,8,0.049661246115631885,8. privacy · learn · data
+lsa,2025-07-01,8,0.05751147043609896,8. privacy · learn · data
+lsa,2025-10-01,8,0.05576090308848959,8. privacy · learn · data
+lsa,2026-01-01,8,0.050006823296012706,8. privacy · learn · data
+lsa,2026-04-01,8,0.06180383563780913,8. privacy · learn · data
+lsa,2026-07-01,8,0.05990800866110481,8. privacy · learn · data
+lsa,2026-10-01,8,0.05516121479690742,8. privacy · learn · data
