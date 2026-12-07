@@ -46,6 +46,7 @@ Applied once, in `finalize_corpus`:
 - whitespace normalized, empty documents dropped;
 - abstracts shorter than 250 characters dropped as uninformative;
 - duplicates removed twice over — by identifier, and by identical text, since papers withdrawn and resubmitted under a new number carry byte-identical abstracts. On this corpus the check found none, which is itself worth knowing: it means the identifier deduplication in the fetch layer already did the job.
+
 The quota shortfall — 214 papers — comes almost entirely from `cs.DB` in the early years, where the category does not publish 40 papers in some months. Filtering then removed 17 abstracts shorter than 250 characters and, notably, **no duplicates at all**: identifier deduplication in the fetch layer had already caught everything.
 
 ## Sampling, and what it biases
@@ -70,8 +71,6 @@ Two things keep this from undermining the results. All three models see exactly 
 
 A proper fix would be a random offset within each month, with the seed recorded in the cache fingerprint so the draw stays reproducible. It costs another full fetch and is not done yet.
 
-**The `cs.DB` quota is not always met.** In the early years the category does not publish 40 papers in some months, which is where most of the 231 missing documents come from.
-
 ## Rebuilding the corpus
 
 ```bash
@@ -87,7 +86,7 @@ Neither directory is committed: the corpus is 15 MB and reproducible from the AP
 
 ## The demo corpus
 
-`data/demo/arxiv-demo.csv.gz` (1.1 MB, about 2,500 documents, growing monthly) ships with the repository so the hosted app starts without training. It is a stratified sample of the full corpus, drawn proportionally within each (category, year) cell, so the category balance and the full date range survive the shrinking.
+`data/demo/arxiv-demo.csv.gz` (1.1 MB, about 2,600 documents, growing monthly) ships with the repository so the hosted app starts without training. It is a stratified sample of the full corpus, drawn proportionally within each (category, year) cell, so the category balance and the full date range survive the shrinking.
 
 It is deliberately a **CSV**, read by the same `CsvSource` any user's data would go through — the public demo therefore doubles as proof that the pipeline is not arXiv-specific.
 
