@@ -38,7 +38,10 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--artifacts", type=Path, default=None, help="where the bundle lives")
     parser.add_argument(
-        "--projection", choices=("pca", "mds"), default="mds", help="topic map layout"
+        "--projection",
+        choices=("pca", "mds"),
+        default=None,
+        help="topic map layout (default: viz.projection from the config)",
     )
     return parser.parse_args(argv)
 
@@ -88,13 +91,22 @@ def main(argv: list[str] | None = None) -> int:
         shares = corpus_shares(bundle, texts)
         # The biggest topic of the best model makes the most convincing example.
         biggest = max(range(len(shares["nmf"])), key=lambda index: shares["nmf"][index])
-        figures["topic-words-nmf"] = topic_words_chart(bundle.models["nmf"], biggest)
+        figures["topic-words-nmf"] = topic_words_chart(
+            bundle.models["nmf"], biggest, top_words=config.viz.top_words_chart
+        )
     else:
         print("No local corpus: the topic map will use equal dot sizes.")
-        figures["topic-words-nmf"] = topic_words_chart(bundle.models["nmf"], 0)
+        figures["topic-words-nmf"] = topic_words_chart(
+            bundle.models["nmf"], 0, top_words=config.viz.top_words_chart
+        )
 
     figures["topic-map"] = topic_map_chart(
-        topic_layout(bundle.models, shares=shares, method=args.projection, seed=config.project.seed)
+        topic_layout(
+            bundle.models,
+            shares=shares,
+            method=args.projection or config.viz.projection,
+            seed=config.project.seed,
+        )
     )
 
     for name, figure in figures.items():

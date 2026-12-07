@@ -35,6 +35,19 @@ ARTIFACT_VERSION = 1
 BUNDLE_FILENAME = "bundle.joblib"
 MANIFEST_FILENAME = "manifest.json"
 
+#: Config keys that were removed from the schema but may still sit in older
+#: bundles' snapshots; dropped before validation so those bundles keep loading.
+_RETIRED_CONFIG_KEYS: dict[str, tuple[str, ...]] = {
+    "evaluation": ("topic_diversity_top_n",),
+}
+
+
+def _drop_retired_keys(raw: dict[str, Any]) -> dict[str, Any]:
+    for section, keys in _RETIRED_CONFIG_KEYS.items():
+        for key in keys:
+            raw.get(section, {}).pop(key, None)
+    return raw
+
 
 class ArtifactError(RuntimeError):
     """Raised when a bundle cannot be loaded or is of an incompatible version."""
@@ -121,7 +134,7 @@ class ModelBundle:
 
         logger.info("Loaded bundle from %s (created %s)", bundle_path, payload["created_at"])
         return cls(
-            config=AppConfig.model_validate(payload["config"]),
+            config=AppConfig.model_validate(_drop_retired_keys(payload["config"])),
             preprocessor=payload["preprocessor"],
             vectorizers=payload["vectorizers"],
             models=payload["models"],

@@ -184,7 +184,6 @@ class ModelsConfig(_Section):
 class EvaluationConfig(_Section):
     top_words: int = Field(default=10, ge=1)
     coherence_metrics: list[Literal["npmi", "umass"]] = Field(default_factory=lambda: ["npmi"])
-    topic_diversity_top_n: int = Field(default=25, ge=1)
     k_search: list[int] = Field(default_factory=lambda: [5, 10, 15, 20])
     holdout_fraction: float = Field(default=0.15, ge=0.0, lt=0.5)
 
@@ -199,7 +198,7 @@ class EvaluationConfig(_Section):
 class VizConfig(_Section):
     top_words_chart: int = Field(default=10, ge=1)
     timeline_freq: str = "QE"
-    projection: Literal["pca", "tsne"] = "pca"
+    projection: Literal["pca", "mds"] = "mds"
 
 
 class LoggingConfig(_Section):

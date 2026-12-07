@@ -82,7 +82,7 @@ preprocessing:
     - experiment
     - compare
     - baseline
-    - accuracy  # confirm after comparing coherence of models with and without this word
+    - accuracy  # debatable: meaningful in vision topics; see the planned stopword experiment
     - state-of-the-art
     - task
     - dataset
@@ -153,14 +153,13 @@ models:
 evaluation:
   top_words: 10
   coherence_metrics: [npmi, umass]
-  topic_diversity_top_n: 25
   k_search: [5, 8, 10, 12, 15, 20]
   holdout_fraction: 0.15      # kept aside for LDA perplexity
 
 viz:
   top_words_chart: 10
   timeline_freq: Q            # pandas period alias: M, Q or Y
-  projection: pca             # pca | tsne
+  projection: mds             # pca | mds; layout of the topic map in make_figures.py
 
 logging:
   level: INFO                 # level written to the log file

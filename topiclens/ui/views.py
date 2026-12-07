@@ -58,7 +58,10 @@ def render_topics_tab(bundle: ModelBundle, reports: ReportData) -> None:
 
     left, right = st.columns([3, 2])
     with left:
-        st.plotly_chart(topic_words_chart(model, topic_index), width="stretch")
+        st.plotly_chart(
+            topic_words_chart(model, topic_index, top_words=bundle.config.viz.top_words_chart),
+            width="stretch",
+        )
     with right:
         st.dataframe(
             topic_words_table(model, topic_index),
