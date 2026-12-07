@@ -20,7 +20,6 @@ import numpy as np
 import pandas as pd
 import plotly.graph_objects as go
 
-from topiclens.evaluation.matching import align_vocabularies
 from topiclens.utils.logging_config import get_logger
 from topiclens.viz.charts import _LAYOUT, MODEL_COLORS
 
@@ -30,40 +29,31 @@ ProjectionMethod = Literal["pca", "mds"]
 
 
 def shared_topic_matrix(models: Mapping[str, Any]) -> tuple[np.ndarray, list[str], list[int]]:
-    """Stack every topic of every model onto one shared vocabulary.
+    """Stack every topic of every model onto the vocabulary all of them share.
 
-    Returns the stacked matrix, the model each row belongs to, and the topic
-    index within that model.
+    Columns are selected by word, not by position, so column j means the same
+    word for every model even when their vocabularies differ.
 
     Raises:
-        ValueError: if fewer than two models are given.
+        ValueError: if fewer than two models are given or they share no words.
     """
     if len(models) < 2:
         raise ValueError("a topic map needs at least two models")
 
     keys = sorted(models)
-    reference = models[keys[0]]
-    shared_words: list[str] | None = None
-    aligned: dict[str, np.ndarray] = {}
+    positions = {
+        key: {str(word): i for i, word in enumerate(models[key].feature_names_)} for key in keys
+    }
+    shared = sorted(set.intersection(*(set(p) for p in positions.values())))
+    if not shared:
+        raise ValueError("the models share no vocabulary; cannot build a topic map")
 
-    for key in keys:
-        block, _, shared = align_vocabularies(
-            models[key].components,
-            models[key].feature_names_,
-            reference.components,
-            reference.feature_names_,
-        )
-        aligned[key] = block
-        shared_words = shared if shared_words is None else shared_words
-
-    # The pairwise alignments above can differ in width; intersect once more by
-    # re-aligning each block to the narrowest vocabulary.
-    width = min(block.shape[1] for block in aligned.values())
-    matrix = np.vstack([block[:, :width] for _, block in sorted(aligned.items())])
-
+    matrix = np.vstack(
+        [models[key].components[:, [positions[key][word] for word in shared]] for key in keys]
+    )
     owners = [key for key in keys for _ in range(models[key].n_topics)]
     indices = [index for key in keys for index in range(models[key].n_topics)]
-    logger.info("Topic map over %d shared features", width)
+    logger.info("Topic map over %d shared features", len(shared))
     return matrix, owners, indices
 
 
