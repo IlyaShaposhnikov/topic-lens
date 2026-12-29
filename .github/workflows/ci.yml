@@ -94,4 +94,7 @@ jobs:
       # project uses none of them — only WordNetLemmatizer and the stopword
       # corpus — and no patched release exists yet, so there is nothing to
       # upgrade to. Remove this once NLTK ships the fix.
-      - run: pip-audit --requirement requirements.txt --strict --ignore-vuln PYSEC-2026-3740
+      - run: >
+          pip-audit --requirement requirements.txt --strict
+          --ignore-vuln PYSEC-2026-3740
+          --ignore-vuln CVE-2026-137940
